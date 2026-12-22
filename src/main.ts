@@ -55,7 +55,7 @@ function renderAgeGate() {
 }
 
 const CHAT_LINES = [
-  'HikaPon first stream!!',
+  'Streamer-01 first stream!!',
   'that cat-ear headset is iconic',
   'mod: be nice everyone',
   'first!',
@@ -80,7 +80,7 @@ function renderGame() {
           <div class="silhouette" aria-hidden="true">
             <div class="head"></div><div class="body"></div>
           </div>
-          <span class="heroine-name">HikaPon · 23</span>
+          <span class="heroine-name">Streamer-01 · 23 (placeholder)</span>
           <span class="heroine-sub">${t(lang, 'placeholder')}</span>
         </button>
         <div class="floaters" id="floaters"></div>

@@ -13,6 +13,15 @@ npm run dev      # http://localhost:5173
 ```bash
 npm test
 npm run build    # output in dist/
+npm run check    # tsc --noEmit && vitest run && vite build (also runs in PR CI)
+```
+
+## PR screenshots
+```bash
+npm run preview  # serves dist/ on :4173
+npm i --no-save puppeteer-core @sparticuz/chromium
+node tools/screenshots.mjs   # docs/screenshots/ 390x844 + 1280x720
+# sandbox note: may need LD_LIBRARY_PATH=/tmp/al2023/lib (libs from @sparticuz/chromium bin/al2023.tar.br)
 ```
 
 ## Deploy
