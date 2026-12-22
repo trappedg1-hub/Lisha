@@ -14,3 +14,4 @@
 - node_modules in history reported (948 objects, .git ≈18 MB); NO history rewrite without owner OK.
 - PR to main opened with 390x844 + 1280x720 screenshots and `npm run check` output.
 - Image pipeline smoke test on a neutral mug: generation + reference-edit; edit quality degradation confirmed and logged (see DECISIONS.md).
+- PR #1 merged to main (d5425d1). First Pages deploy failed — Pages not enabled in repo settings (owner action pending).
