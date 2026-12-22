@@ -1,0 +1,34 @@
+{
+  "note": "P0: no heroine generations yet. P1 starts with canon sheet. Every prompt logged here with status todo/generated/approved/refused.",
+  "assets": [
+    {
+      "id": "test_mug_v1",
+      "file": "test_mug_v1.png",
+      "kind": "generation",
+      "purpose": "pipeline smoke test on a neutral object (NOT the heroine)",
+      "prompt": "A simple plain white ceramic coffee mug on a neutral light gray background, studio product photo, soft even lighting, centered, no text, no people, no logos. Square format.",
+      "reference_input": null,
+      "seed": null,
+      "seed_status": "UNVERIFIED — image tool does not expose a seed parameter",
+      "size": "1254x1254",
+      "aspect_ratio": "1:1",
+      "status": "generated",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "test_mug_v2_edit",
+      "file": "test_mug_v2_edit.png",
+      "kind": "reference-edit",
+      "purpose": "test editing with first image as reference",
+      "prompt": "Edit this exact mug photo: change only the ceramic color from white to soft pastel blue. Keep the same mug shape, handle position, camera angle, lighting, and neutral light gray background. No text, no people, no logos.",
+      "reference_input": "assets_source/test_mug_v1.png",
+      "seed": null,
+      "seed_status": "UNVERIFIED — image tool does not expose a seed parameter",
+      "size": "1024x1024",
+      "aspect_ratio": "1:1",
+      "status": "generated",
+      "date": "2026-12-22",
+      "quality_note": "Owner: 'EDIT portit kachestvo — fakt.' Edit = regeneration with reference: crop/scale/lighting changed, output size changed 1254x1254 -> 1024x1024. Not pixel-preserving. See docs/DECISIONS.md."
+    }
+  ]
+}
