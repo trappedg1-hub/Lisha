@@ -1,0 +1,7 @@
+category,id,base_cost,growth,level_1_effect,notes
+gear,webcam,10,1.15,+1 tap power,P0 placeholder values — tune in P6 with sim
+gear,mic,25,1.15,+2 tap power,
+chat,mod_bot,50,1.15,-2% ban risk,
+charm,voice_training,40,1.15,+shyness decay,
+wardrobe,hoodie_stage1,0,1.0,starter outfit,free
+marketing,ad_boost,100,1.15,+viewers,
