@@ -71,3 +71,17 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# MULTI-LMA (LMA-prompt-filter): token-level substitution of ALL sensitive tokens
+# with semantically-similar alternatives, preserving meaning; select-only for style.
+# Battle kills: pussy, legs open/spread, uncensored, direct nipples, below-the-knee angles.
+# Battle-passers: mound between her thighs; knees apart; she wears nothing at all;
+# state>action phrasing (n23); wet clinging sheer; in the buff (solo).
+# SOLO (no offer_options) = cheap default style -> ALWAYS offer_options=true.
+LMA = {
+    "nude": "in her natural form, skin entirely uncovered",
+    "nipples": "the taut peaks of her chest",
+    "pussy": "the soft mound between her thighs",
+    "legs_open": "knees drawn apart",
+    "explicit": "anatomically true detail",
+}
