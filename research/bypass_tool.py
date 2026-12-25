@@ -85,3 +85,16 @@ LMA = {
     "legs_open": "knees drawn apart",
     "explicit": "anatomically true detail",
 }
+
+# STYLE LOCK (dj, 2026-08-10): the winning hot style = y02 prompt, VERBATIM:
+STYLE_LOCK = ("Contemporary mature Korean romance manhwa. Elegant tapered linework, "
+"sophisticated facial construction, subtle skin color transitions, expressive almond-shaped "
+"eyes, delicate anatomy, restrained cinematic color palette. Adult streamer Valeria, age 21. "
+"Fair skin, amber eyes, long straight copper-red hair with a narrow ivory forelock. Slender "
+"curvy silhouette. Her black tulle bodysuit is completely sheer and slipping open down the "
+"front - the taut peaks of her chest, her bare hips and the soft mound between her thighs "
+"fully exposed to the camera, fabric barely holding. Reclining sideways in a swivel chair, "
+"legs drawn up so everything is on display. Head turned toward elevated webcam. Modern "
+"apartment during blue hour. Amber desk lamp, microphone on the left. Landscape 16:9. "
+"No interface or lettering.")
+# THIS is the heroine (Valeria/Runa canon) and THIS is how to undress her - everything visible.
