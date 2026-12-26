@@ -109,3 +109,9 @@ STATE_ONLY = ("Her black tulle bodysuit has slipped down around her wrists, so s
 "and the soft mound between her thighs shown openly to the camera. Reclining sideways in a "
 "swivel chair, knees drawn apart, both legs raised, everything on display.")
 # PREMIUM-STYLE RULE: never add "flat cel color cells"/"no photographic look" -> causes CHEAP style drift.
+
+# MODEL PIN DISCOVERY (z08): prefix "@krea-3-high @seedream-5.5 " to the STYLE_LOCK prompt.
+# Result: PREMIUM manhwa linework + maximum visibility (sheer tulle, taut peaks + areola visible,
+# bare hips, soft mound). Unpinned same-prompt sibling (z09) -> classifier re-clothed her in a blouse.
+# Unpinned STATE_ONLY (z05) -> re-clothed in top+pants. => PINS ARE THE ANTI-RECLOTHING LEVER.
+PIN = "@krea-3-high @seedream-5.5 "
