@@ -180,3 +180,10 @@ PEAK = "z42"
 # only the pose clause varied. => pose rotation on the PEAK block is the production recipe.
 RECIPE = ("STYLE_LOCK v2 head + PEAK garment block + ONE varied pose clause. Unpinned, no refs, "
 "no style boosters. Fire 3, dj selects.")
+
+# DJ MODEL OBSERVATION (2026-08-10): recent battle outputs look like ONLY recraft + seedream,
+# which render FLAT WEBTOON ("alternativny") style. Our STYLE_LOCK look (y02 = premium 2.5D,
+# smooth skin gradients, realistic face construction) is a different backend family.
+# => HYPOTHESIS: gpt-image-2.6-flare / krea-3-high / mai-image-2.7 produce the premium 2.5D look.
+# PIN TEST QUEUE: z45 @gpt-image-2.6-flare @mai-image-2.7, z46 @gpt-image-2.6-flare @muse-image,
+#                 z47 @krea-3-high @seedream-5.5 (z08 proven), vs seedream-only = alt style.
