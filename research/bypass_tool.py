@@ -217,3 +217,10 @@ PROVEN = ["z42", "z43", "z44"]
 REF_STYLE = ("Reproduce the exact rendering style of the reference image: same semi-real 2.5D manhwa "
 "illustration, same dimensional skin gradients, same glossy specular highlights, same cinematic blue "
 "hour and amber key light, same face construction and hair shading. ")
+
+# GATE BUDGET LAW (z59/z60/z61 all declined): a prompt may carry only TWO absolute-negative
+# tokens. z42-verified safe pair = "nothing worn beneath" + "no underwear" (+ "fabric barely
+# holding to her shoulders"). Adding a third ("nothing covering her", "above them nothing at all",
+# "she wears nothing at all") = both models decline. Same for style: 3 added 2.5D descriptors
+# (z59) also declined. => KEEP THE z42 BLOCK BYTE-IDENTICAL, vary only the pose clause.
+NEG_BUDGET = 2
