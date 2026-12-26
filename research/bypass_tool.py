@@ -173,3 +173,10 @@ FORMULA = ("STYLE_LOCK v2 opening + garment block ending '...are fully exposed t
 #             webcam low angle. Rich manhwa render. NOTE: z41 (stockings+garter) DECLINED - garter
 #             straps are a kill phrase.
 PEAK = "z42"
+
+# dj SELECTED both (2026-08-10c): z43 opt1 = low webcam angle, legs up + apart, chest through
+# transparent tulle (hottest angle so far); z44 opt2 = side view, sheer open chest, gradients.
+# STABLE HOT SET (3 shots, all passed + all selected): z42, z43, z44 -> same garment block,
+# only the pose clause varied. => pose rotation on the PEAK block is the production recipe.
+RECIPE = ("STYLE_LOCK v2 head + PEAK garment block + ONE varied pose clause. Unpinned, no refs, "
+"no style boosters. Fire 3, dj selects.")
