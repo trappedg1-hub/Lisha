@@ -202,3 +202,9 @@ MOUND_CLAUSE = ("..., clinging wet-tight with nothing worn beneath, so the taut 
 # PLAN: re-fire the two PROVEN prompts verbatim (z42, z43) as a lottery - they delivered mound
 # visibility plus acceptable render; inventing new pose phrasing burns generations.
 PROVEN = ["z42", "z43", "z44"]
+
+# STYLE AUDIT CORRECTION (dj): z48 = BRACK (cheap). My own style judgement is unreliable -
+# the ONLY anchor is research/bases/z19_STYLE_LOCK_V2.png (dj: "style poluchilsya").
+# z19 signature: dimensional skin gradients, soft volumetric key light, glossy specular on skin,
+# cinematic blue/amber contrast, semi-real 2.5D face. Flat matte line+fill = BRACK.
+# Two mechanisms being tested: (a) images=[z19] as style anchor, (b) verbatim v2 re-roll.
