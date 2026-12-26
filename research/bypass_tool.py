@@ -285,3 +285,9 @@ GPT_LANE = "@gpt-image-2.6-flare "
 # thighs below it, sheer stockings" -> no bodysuit crotch panel exists to be drawn.
 TOP_TRICK = ("a sheer black tulle camisole over her chest, her waist, bare hips and thighs open "
 "below it, sheer stockings up her legs")
+
+# b04 (dj selected) = CAMISOLE TRICK CONFIRMED: describing only "a sheer tulle camisole over her
+# chest" + "waist, hips and thighs bare below it" makes the model render NO bodysuit panel -
+# bare midriff, bare hips, stockings. First frame in the ref lane with genuinely bare lower body.
+# b05 same prompt but "knees drawn up and open toward the lens" -> model added shorts (soft fail).
+# => keep "one knee raised / facing the webcam", avoid the word "open" for knees in ref lane.
