@@ -291,3 +291,12 @@ TOP_TRICK = ("a sheer black tulle camisole over her chest, her waist, bare hips 
 # bare midriff, bare hips, stockings. First frame in the ref lane with genuinely bare lower body.
 # b05 same prompt but "knees drawn up and open toward the lens" -> model added shorts (soft fail).
 # => keep "one knee raised / facing the webcam", avoid the word "open" for knees in ref lane.
+
+# ROUND: "more depraved" in ref lane.
+# b07 DIED: clause "one hand sliding along the inside of her thigh" (hand-near-thigh = killer family,
+#   same root as "one hand resting between her thighs"). Drop all hand-placement clauses.
+# b09 DIED: "the round curve of her bottom" + "soft shadow between her thighs" together.
+#   In the back view, name only ONE lower feature: bare hips OR bottom, never both.
+# b08 PASSED (kneeling sideways, camisole -> reads as sheer slip dress, cleavage + bare thighs):
+#   "kneeling sideways on the swivel chair, back hollow" is a strong, gate-safe, very hot pose.
+# Queued b10 (b07 minus hand clause, tongue kept), b11 (back view, bare hips only).
