@@ -232,5 +232,9 @@ NEG_BUDGET = 2
 #   @mai-image-2.7 @muse-image -> a03: HOT, sheer transparent tulle, chest + hips readable, good render = BEST PIN
 #   @krea-3-high @seedream-5.5 -> z08 good / z47 character sheet (unstable)
 #   @muse-image @seedream-5.0-pro -> z15 alt style
-# ALWAYS PIN. Never leave the battle to the default backend.
-BEST_PIN = "@mai-image-2.7 @muse-image "
+# !! PINS RETRACTED (dj): @model prefixes are IGNORED by the arena battle - option 2 was never
+# the pinned agent. No pin has ever produced a result he had not already seen.=> never use @ again.
+# REAL STYLE MECHANISM (corrected): 2 options returned = both models answered = premium lane present;
+# 1 option returned = a top model declined at the gate and only the cheap base backend rendered.
+# => STYLE IS GATE MANAGEMENT: keep the prompt in the exact passing zone so BOTH models answer.
+BEST_PIN = None
