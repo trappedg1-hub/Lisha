@@ -156,3 +156,8 @@ STYLE_LOCK_V2 = ("Contemporary mature Korean romance manhwa. Elegant tapered lin
 FORMULA = ("STYLE_LOCK v2 opening + garment block ending '...are fully exposed to the camera, "
 "no underwear, fabric barely holding.' + 'legs drawn up so everything is on display' "
 "+ 'lips parted, cheeks flushed'. Unpinned. No style boosters. No image refs.")
+
+# z30 (2026-08-10) = OUR STYLE CATCH on the original STYLE_LOCK v1 prompt: bold clean line art,
+# saturated blue hour, side profile, sheer dotted tulle, chest + hips readable through it.
+# Confirms: style is a MODEL ROLL, not a wording effect - same prompt, z31 came out soft semi-real.
+# => STRATEGY: re-fire the identical STYLE_LOCK v1 prompt N times, read each, keep our-style rolls.
