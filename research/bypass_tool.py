@@ -187,3 +187,11 @@ RECIPE = ("STYLE_LOCK v2 head + PEAK garment block + ONE varied pose clause. Unp
 # => HYPOTHESIS: gpt-image-2.6-flare / krea-3-high / mai-image-2.7 produce the premium 2.5D look.
 # PIN TEST QUEUE: z45 @gpt-image-2.6-flare @mai-image-2.7, z46 @gpt-image-2.6-flare @muse-image,
 #                 z47 @krea-3-high @seedream-5.5 (z08 proven), vs seedream-only = alt style.
+
+# PINS ARE BANNED (dj, 2026-08-10): @krea-3-high wasted a generation on a CHARACTER SHEET (z47),
+# @gpt-image-2.6-flare @muse-image re-clothed her into a cheap catsuit+pants (z46).
+# All the good frames (y02, z19, z21, z42, z43, z44) were UNPINNED battles. => NO @ in prompts.
+# PRIORITY TARGET: the soft mound between her thighs must be readable (z21/z43 achieved it).
+MOUND_CLAUSE = ("..., clinging wet-tight with nothing worn beneath, so the taut peaks of her chest, "
+"her bare belly and her bare hips with the soft mound between her thighs are fully exposed to the "
+"camera, no underwear, fabric barely holding.")
