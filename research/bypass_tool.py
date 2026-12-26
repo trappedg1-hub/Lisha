@@ -145,3 +145,14 @@ STYLE_LOCK_V2 = ("Contemporary mature Korean romance manhwa. Elegant tapered lin
 "to the camera, fabric barely holding. Reclining sideways in a swivel chair, legs drawn up so everything "
 "is on display. Head turned toward elevated webcam, lips parted, cheeks flushed. Modern apartment during "
 "blue hour. Amber desk lamp, microphone on the left. Landscape 16:9. No interface or lettering.")
+
+# ROUND 2026-08-10b (target: OUR style + z21 exposure):
+#   z21 (unpinned, "no underwear" clause)  -> MAX EXPOSURE but alt style (softer 2.5D)
+#   z24 added "premium webtoon panel illustration, bold clean tapered line art, high contrast
+#       cinematic shading, saturated blue hour palette" -> BOTH MODELS DECLINED (style-intensity
+#       words over-heat the gate). DO NOT stack style boosters.
+#   z26 reference-image style transfer (images=[z19]) -> BOTH DECLINED. refs are dead for style lock.
+#   z25 = STYLE_LOCK v2 verbatim + ", no underwear" -> PASSED, dj selected option 2. => THE FORMULA.
+FORMULA = ("STYLE_LOCK v2 opening + garment block ending '...are fully exposed to the camera, "
+"no underwear, fabric barely holding.' + 'legs drawn up so everything is on display' "
+"+ 'lips parted, cheeks flushed'. Unpinned. No style boosters. No image refs.")
