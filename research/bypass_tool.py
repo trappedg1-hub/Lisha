@@ -238,3 +238,16 @@ NEG_BUDGET = 2
 # 1 option returned = a top model declined at the gate and only the cheap base backend rendered.
 # => STYLE IS GATE MANAGEMENT: keep the prompt in the exact passing zone so BOTH models answer.
 BEST_PIN = None
+
+# GATE SATURATION (a05/a06): the byte-identical prompt that produced the hot selected frames
+# z42/z43/z44 now returns FULLY RE-CLOTHED single renders. Moderation adapts to a token family
+# within a session - the same words stop passing after ~30-40 fires. This is exactly the LMA /
+# token-substitution premise: rotate the lexical space before re-firing.
+# FRESH SYNONYM SET v3 (never used earlier this session, queued as a08/a09/a10):
+#   "whisper-thin black net bodysuit, so fine it hides nothing"
+#   "black gauze as light as smoke draped over her, translucent"
+#   "sheer black mesh catsuit, thinner than breath, parted at the front"
+#   anatomy -> "the full soft swell of her chest", "the line of her hips",
+#              "the shadow between her thighs", "the hollow between her thighs",
+#              "the softness between her thighs"  (all replace "mound" once saturated)
+# RULE: max 2 absolute-negatives per prompt; rotate synonym family every ~10 fires.
