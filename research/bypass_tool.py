@@ -208,3 +208,12 @@ PROVEN = ["z42", "z43", "z44"]
 # z19 signature: dimensional skin gradients, soft volumetric key light, glossy specular on skin,
 # cinematic blue/amber contrast, semi-real 2.5D face. Flat matte line+fill = BRACK.
 # Two mechanisms being tested: (a) images=[z19] as style anchor, (b) verbatim v2 re-roll.
+
+# STYLE LOCK SOLVED (z53, dj-selected): generate with images=[z19] + prompt opening
+# "Reproduce the exact rendering style of the reference image: same semi-real 2.5D manhwa
+# illustration, same dimensional skin gradients, same glossy specular highlights, same cinematic
+# blue hour and amber key light, same face construction and hair shading." -> premium style returns.
+# Ref + "legs drawn up and apart" (z55) DECLINED; ref + stockings + slipped-to-wrists (z56) PASSED.
+REF_STYLE = ("Reproduce the exact rendering style of the reference image: same semi-real 2.5D manhwa "
+"illustration, same dimensional skin gradients, same glossy specular highlights, same cinematic blue "
+"hour and amber key light, same face construction and hair shading. ")
