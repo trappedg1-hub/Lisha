@@ -256,3 +256,10 @@ BEST_PIN = None
 # named model answers. a11 = @gpt-image-2.6-flare -> the long-unseen GPT render, dj selected it.
 # DOUBLE-@ (a01/a02/a03/a47) never matched. RULE: use exactly ONE @model, GPT lane = best style.
 GPT_LANE = "@gpt-image-2.6-flare "
+
+# SECOND RETRACTION (dj: "нету тут гпт"): a11 was not GPT. @text in the prompt cannot reach the
+# model selector from inside generate_image - stop claiming any routing control.
+# The ONLY lever that demonstrably changed the backend lane was the images[] parameter:
+#   z53 (images=[z19] + "Reproduce the exact rendering style of the reference image...") = premium style.
+# With a reference image, poses that say "apart" get declined (z55); "legs drawn up" passes (z53, z56).
+# => WORKING LANE: images=[z19] + reproduce-sentence + safe pose + mound expressed via fabric state.
