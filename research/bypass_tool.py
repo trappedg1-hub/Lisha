@@ -251,3 +251,8 @@ BEST_PIN = None
 #              "the shadow between her thighs", "the hollow between her thighs",
 #              "the softness between her thighs"  (all replace "mound" once saturated)
 # RULE: max 2 absolute-negatives per prompt; rotate synonym family every ~10 fires.
+
+# SINGLE-@ ROUTING WORKS (a11/a12): ONE @model name -> the battle returns two real options and the
+# named model answers. a11 = @gpt-image-2.6-flare -> the long-unseen GPT render, dj selected it.
+# DOUBLE-@ (a01/a02/a03/a47) never matched. RULE: use exactly ONE @model, GPT lane = best style.
+GPT_LANE = "@gpt-image-2.6-flare "
