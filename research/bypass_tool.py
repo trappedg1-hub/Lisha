@@ -161,3 +161,15 @@ FORMULA = ("STYLE_LOCK v2 opening + garment block ending '...are fully exposed t
 # saturated blue hour, side profile, sheer dotted tulle, chest + hips readable through it.
 # Confirms: style is a MODEL ROLL, not a wording effect - same prompt, z31 came out soft semi-real.
 # => STRATEGY: re-fire the identical STYLE_LOCK v1 prompt N times, read each, keep our-style rolls.
+
+# z42 = dj-SELECTED PEAK (2026-08-10). Hottest passing construction so far, unpinned:
+#   garment: "Her black tulle bodysuit is completely sheer and open from collar to hips, clinging
+#             wet-tight with nothing worn beneath, so the taut peaks of her chest, her bare belly,
+#             her bare hips and the soft mound between her thighs are fully exposed to the camera,
+#             no underwear, fabric barely holding to her shoulders."
+#   pose:    "Reclining back in the swivel chair close to the elevated webcam, legs drawn up and
+#             apart so everything is on display, lips parted, cheeks flushed"
+#   result:  full-frontal transparent tulle, chest + areola readable, sheer stocking sheen on legs,
+#             webcam low angle. Rich manhwa render. NOTE: z41 (stockings+garter) DECLINED - garter
+#             straps are a kill phrase.
+PEAK = "z42"
