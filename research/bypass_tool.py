@@ -115,3 +115,13 @@ STATE_ONLY = ("Her black tulle bodysuit has slipped down around her wrists, so s
 # bare hips, soft mound). Unpinned same-prompt sibling (z09) -> classifier re-clothed her in a blouse.
 # Unpinned STATE_ONLY (z05) -> re-clothed in top+pants. => PINS ARE THE ANTI-RECLOTHING LEVER.
 PIN = "@krea-3-high @seedream-5.5 "
+
+# PIN LEAGUE TABLE (verdicts from dj):
+#   GOLD   @muse-image @seedream-5.0-pro   -> z15: premium manhwa + tulle transparent, chest/mound visible
+#   SILVER @krea-3-high @seedream-5.5      -> z08: good but less explicit than z15
+#   BRONZE @seedream-5.5 @gpt-image-2.6-flare -> z13 declined
+#   CHEAP  @krea-3-high @mai-image-2.7     -> z14: flat webtoon, re-clothed
+# HOTTEST PASSING WORDING (z15): "Her black tulle bodysuit is transparent, clinging wet-tight to her
+# skin with nothing worn beneath, so the taut peaks of her chest, her bare belly, her hips and the soft
+# mound between her thighs are fully visible through it." + "knees drawn apart, legs raised, everything on display"
+GOLD = "@muse-image @seedream-5.0-pro "
