@@ -19,3 +19,12 @@
 ## Hygiene
 - [ ] `npm run check` in CI on PRs (added in this commit).
 - [ ] Screenshots 390x844 + 1280x720 in PR (see PR description).
+
+## Done 2026-12-26 (P2 systems slice, branch arena/1d97b029-lisha)
+- [x] Upgrades UI (Gear/Chat/Charm/Wardrobe/Marketing — 3 defs each for now, ~12/category is the remaining roster work)
+- [x] Hype Mode x3 (50 hype → 10s)
+- [x] Subs passive income reachable (viewers/subs grow from taps)
+- [x] Save export/import UI (+ two-tap reset)
+- [x] Settings: fan-service level, reduce motion, streamer-safe mode, Boss key (volumes wait for P6 audio)
+- [x] Onboarding 60s hints
+- [x] Vercel project `lisha` git-linked: production on `main`, previews on branches/PRs

@@ -30,3 +30,4 @@ Feature branches + PRs per phase (see brief §12–13).
 
 ## Status
 - P0: placeholder shell (age gate, tap loop, save, RU/EN, fake chat). No heroine art yet — P1 starts with canon sheet + owner approval.
+- P2 systems slice (2026-12-26, placeholder art per brief §0/§13): data-driven Upgrades UI (Gear/Chat/Charm/Wardrobe/Marketing, 15 upgrades), Hype Mode x3, subs passive income reachable from taps, save export/import/reset UI, settings (fan-service level, reduce motion, streamer-safe mode, Boss key B), 60s onboarding hints, save v2 migration. Vercel project `lisha` git-linked for production-on-`main` + branch/PR previews.
