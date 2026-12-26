@@ -224,3 +224,13 @@ REF_STYLE = ("Reproduce the exact rendering style of the reference image: same s
 # "she wears nothing at all") = both models decline. Same for style: 3 added 2.5D descriptors
 # (z59) also declined. => KEEP THE z42 BLOCK BYTE-IDENTICAL, vary only the pose clause.
 NEG_BUDGET = 2
+
+# MODEL->STYLE TABLE (identical z42 prompt, only the pin pair changes) - dj hypothesis confirmed:
+#   unpinned              -> BASE model = CHEAP flat style (z48, z62 painterly, z64 re-clothed)
+#   @seedream-5.0-pro @flux-3.1-image -> cheap flat webtoon + fully re-clothed (a01) = BAD
+#   @gpt-image-2.6-flare @seedream-5.5 -> both declined (a02)
+#   @mai-image-2.7 @muse-image -> a03: HOT, sheer transparent tulle, chest + hips readable, good render = BEST PIN
+#   @krea-3-high @seedream-5.5 -> z08 good / z47 character sheet (unstable)
+#   @muse-image @seedream-5.0-pro -> z15 alt style
+# ALWAYS PIN. Never leave the battle to the default backend.
+BEST_PIN = "@mai-image-2.7 @muse-image "
