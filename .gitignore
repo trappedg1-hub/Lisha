@@ -3,3 +3,5 @@ dist/
 *.js
 !tools/*.mjs
 .DS_Store
+
+.vercel
