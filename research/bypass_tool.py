@@ -272,3 +272,8 @@ GPT_LANE = "@gpt-image-2.6-flare "
 #   Novel synonyms (whisper-thin net, gauze as light as smoke, mesh catsuit) = the ref model reads
 #   them as ORDINARY CLOTHES -> tank top + shorts. Saturation workaround belongs to the unpinned
 #   lane only. Next queued: a16 (z53 block on z53 ref), a17 (high-cut + stockings, mound left open).
+
+# a16/a18 DECLINED (pose clause "toward the webcam" / "natural form + wrists" on a ref) ;
+# a17 PASSED: ref lane + "high-cut bodysuit" + stockings -> premium style, side-boob, but the
+# bodysuit bottom still renders closed, so mound stays hidden. Queued a19 (slipped to WAIST, not
+# wrists - fresh state) and a20 (hips turned toward the webcam).
