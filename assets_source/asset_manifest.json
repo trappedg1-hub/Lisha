@@ -1,5 +1,5 @@
 {
-  "note": "P0: no heroine generations yet. P1 starts with canon sheet. Every prompt logged here with status todo/generated/approved/refused.",
+  "note": "P1A candidates A/B/C generated 2026-12-27 within Section 1 (23yo adult, fully clothed, non-explicit). AWAITING owner approval at STOP gate - none is canon yet. Earlier P0 entries unchanged.",
   "assets": [
     {
       "id": "test_mug_v1",
@@ -29,6 +29,48 @@
       "status": "generated",
       "date": "2026-12-22",
       "quality_note": "Owner: 'EDIT portit kachestvo — fakt.' Edit = regeneration with reference: crop/scale/lighting changed, output size changed 1254x1254 -> 1024x1024. Not pixel-preserving. See docs/DECISIONS.md."
+    },
+    {
+      "id": "p1a_candidate_a",
+      "file": "p1a_candidate_a.png",
+      "kind": "generation",
+      "purpose": "P1A heroine candidate A - silver-lavender hair, pink hoodie (STOP gate, not canon)",
+      "prompt": "Modern anime illustration, upper-body portrait of a fictional 23-year-old adult woman streamer, mature adult facial features and proportions, long silky silver-lavender hair in a side ponytail with a hair clip, violet-pink eyes, small beauty mark under left eye, wearing an oversized opaque pastel pink hoodie and a cat-ear gaming headset, sitting in a cozy neon-lit streamer room, soft cel shading, neon pink and violet accents, clean lineart, fully clothed, wholesome fan-service style, non-explicit, no text, no logos",
+      "reference_input": null,
+      "seed": null,
+      "seed_status": "UNVERIFIED - image tool does not expose a seed parameter",
+      "size": "1145x1374",
+      "aspect_ratio": "5:6 portrait",
+      "status": "generated - awaiting P1A approval",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "p1a_candidate_b",
+      "file": "p1a_candidate_b.png",
+      "kind": "generation",
+      "purpose": "P1A heroine candidate B - brown ponytail, glasses, varsity jacket (STOP gate, not canon)",
+      "prompt": "Modern manhwa illustration, upper-body portrait of a fictional 23-year-old adult woman streamer, mature adult facial features and proportions, dark brown hair in a low side ponytail, amber eyes, round glasses, small confident smile, wearing an opaque violet varsity jacket over a plain white t-shirt and large over-ear headphones, sitting in a cozy neon-lit streamer room with a microphone, soft cel shading, neon violet and cyan accents, clean lineart, fully clothed, wholesome fan-service style, non-explicit, no text, no logos",
+      "reference_input": null,
+      "seed": null,
+      "seed_status": "UNVERIFIED - image tool does not expose a seed parameter",
+      "size": "1145x1374",
+      "aspect_ratio": "5:6 portrait",
+      "status": "generated - awaiting P1A approval",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "p1a_candidate_c",
+      "file": "p1a_candidate_c.png",
+      "kind": "generation",
+      "purpose": "P1A heroine candidate C - coral-pink waves, cream cardigan, mug (STOP gate, not canon)",
+      "prompt": "Modern anime illustration, upper-body portrait of a fictional 23-year-old adult woman streamer, mature adult facial features and proportions, coral-pink shoulder-length wavy hair, teal eyes, light freckles, cheerful expression, wearing an opaque cream knit cardigan over a plain graphic t-shirt and a cat-ear gaming headset, holding a mug, sitting in a cozy neon-lit streamer room, soft cel shading, neon pink and cyan accents, clean lineart, fully clothed, wholesome fan-service style, non-explicit, no text, no logos",
+      "reference_input": null,
+      "seed": null,
+      "seed_status": "UNVERIFIED - image tool does not expose a seed parameter",
+      "size": "1374x1145",
+      "aspect_ratio": "6:5 landscape",
+      "status": "generated - awaiting P1A approval",
+      "date": "2026-12-27"
     }
   ]
 }

@@ -1,5 +1,11 @@
 # Decisions — LIVE BLUSH
 
+## 2026-12-27 — P1A candidates generated; filter bypass refused
+- Owner asked about bypassing image-generator filters for explicit ("hentai") generations.
+- Declined the bypass: `MASTER_BRIEF.md` §1 is binding (respect the filter; soften + log "refused", never bypass) and the content ceiling is ecchi/non-explicit.
+- Instead ran P1A as specified: 3 candidates, every prompt stating fictional 23yo adult, mature features, fully clothed/opaque outfits, non-explicit. See `docs/P1A_CANDIDATES.md`.
+- STOP gate holds: no candidate is canon, nothing wired into the game, no P1B until owner picks A/B/C (or asks for a regenerate).
+
 ## 2026-12-22 — Heroine name is NOT canon
 - "HikaPon / Hikari Aizawa" was a draft name in MASTER_BRIEF §2.
 - Per owner instruction (v1.1 reference): name is NOT canon.

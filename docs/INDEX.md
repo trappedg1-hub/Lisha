@@ -15,6 +15,7 @@
 - CHANGELOG.md — per-phase log.
 - COMPLIANCE_CHECKLIST.md — Section 1 gate.
 - fabric_rendering.md — material-rendering reference (non-explicit).
+- P1A_CANDIDATES.md — 3 heroine candidates A/B/C, STOP gate awaiting owner pick (2026-12-27).
 - balance.csv — placeholder tuning table.
 - CREDITS.md, QA.md.
 

@@ -3,7 +3,7 @@
 ## Blocked on owner input
 - [ ] Receive ADDENDA v1.1–v1.8 canonical files → file in /docs, update INDEX.
 - [ ] Phase 0.5 (v1.3) spec → UNVERIFIED until received.
-- [ ] P1A: 3 heroine candidates (neutral placeholder until then) → STOP for approval.
+- [x] P1A: 3 heroine candidates generated 2026-12-27 (`docs/P1A_CANDIDATES.md`, `assets_source/p1a_candidate_*.png`) → **STOP: awaiting owner pick A/B/C/none before P1B.**
 - [ ] P1B: 3 styles → STOP. P1C: canon lock → STOP.
 - [ ] Decision: rewrite git history to purge node_modules? (needs explicit OK; .git ≈18 MB now)
 
