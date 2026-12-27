@@ -3,7 +3,7 @@
     1920,
     1080
   ],
-  "count": 17,
+  "count": 16,
   "items": [
     {
       "id": "s01",
@@ -95,25 +95,6 @@
       ],
       "is_16_9": true,
       "padded": true,
-      "beat": null,
-      "shot": "",
-      "line": "",
-      "style_ref": false
-    },
-    {
-      "id": "s13",
-      "source": "research/bases/s13_BEAT6_FEET_ON_DESK.png",
-      "frame": "assets/frames/s13.png",
-      "source_size": [
-        1376,
-        768
-      ],
-      "frame_size": [
-        1920,
-        1080
-      ],
-      "is_16_9": true,
-      "padded": false,
       "beat": null,
       "shot": "",
       "line": "",

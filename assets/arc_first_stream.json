@@ -39,22 +39,23 @@
       "shot": "legs stretched along the seat toward the webcam, hoodie as a dress, bare feet to the lens",
       "chat": "ножки, я так и знал",
       "state": "градус растёт"
-    },
-    {
-      "n": 6,
-      "frame": "research/bases/s13_BEAT6_FEET_ON_DESK.png",
-      "shot": "legs out along the seat, bare feet up on the desk edge to the lens, hands behind her head",
-      "chat": "ножки на стол, ну всё, я не работаю",
-      "state": "чат давит"
     }
   ],
   "prop_lock": "keyboard bottom-left, mouse bottom-center, webcam fixed above monitor, wide framing",
   "rejected": [
     "s11 (na коленях, не выбран)",
-    "s12 (повтор s07, слабый эскалейшн)"
+    "s12 (повтор s07, слабый эскалейшн)",
+    "s13 (beat 6) - rejected by dj: hoodie rendered as a different garment"
   ],
   "declined_by_filter": [
     "s14 (bent over the desk, hips back)",
     "s15 (kneeling, bare hip)"
+  ],
+  "planned": [
+    6,
+    7,
+    8,
+    9,
+    10
   ]
 }

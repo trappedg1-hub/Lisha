@@ -36,3 +36,15 @@ camera geometry and the chat pressure. Beat 10 = bare hips + thighs + stockings,
   hands, hem riding high, knees and bare thighs out of it, leaning toward the webcam.
 - The black tulle (beats 8-10) is a cut to a later moment, not a reveal under the hoodie.
 - Still canon: bare feet, no socks.
+
+## LEGS-TO-VIEWER ladder (beats 6-10), costume locked to the s02 hoodie
+Camera and props stay as in beats 1-5. Her feet never sit on the keyboard area; the desk keeps its
+props. Heat comes from leg geometry and line, not from new clothes.
+
+| # | leg geometry | note |
+|---|---|---|
+| 6 | both legs extended along the seat toward the lens, ankles crossed, hands behind her head | the clean "line" shot |
+| 7 | one leg hooked over the armrest straight to camera, second knee drawn up | diagonal composition |
+| 8 | both feet up on the armrest, knee triangle open to the lens, hoodie hem sliding high | the fan-favourite angle |
+| 9 | legs lifted along the chair backrest, feet near the headrest, back arched | the aesthetic "upside" pose |
+| 10 | legs straight at the viewer, feet close to the frame edge, chin up, eyes on the lens | finale of the first stream |
