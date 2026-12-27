@@ -64,3 +64,8 @@ Camera distance must not creep closer - full body + chair base stay visible.
 - REJECTED: s11 (kneeling, hoodie loose), s12 (a near-copy of s07).
 - Reading: he picks **leg-toward-camera geometry and new silhouettes**, and rejects pose repeats.
   Every next beat must change the geometry, not the mood.
+
+## Acceptance rule (dj)
+A frame counts only if dj picks it in a two-option battle. **Auto-saved single generations are not
+accepted** unless he says otherwise. offer_options stays on for every pose; the 3-battles-per-turn
+cap means day 1 is finished across several turns.
