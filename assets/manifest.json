@@ -3,7 +3,7 @@
     1920,
     1080
   ],
-  "count": 17,
+  "count": 19,
   "items": [
     {
       "id": "s01",
@@ -136,6 +136,44 @@
       "beat": null,
       "shot": "",
       "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "u03",
+      "source": "research/bases/u03_BEAT8_LEGS_UP.png",
+      "frame": "assets/frames/u03.png",
+      "source_size": [
+        2752,
+        1536
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "h08",
+      "source": "research/bases/h08_BEAT_LEG_OVER_ARM.png",
+      "frame": "assets/frames/h08.png",
+      "source_size": [
+        2816,
+        1584
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": "beat_01",
+      "shot": "opener: reclined, one leg over the armrest, whole body",
+      "line": "Опять ты последний. Я уже думала, ты не придёшь.",
       "style_ref": false
     },
     {
