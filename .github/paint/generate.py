@@ -15,7 +15,7 @@ import random
 import time
 
 import torch
-from diffusers import AutoPipelineForImage2Image, AutoPipelineForInpainting, AutoPipelineForText2Image
+from diffusers import AutoPipelineForImage2Image, AutoPipelineForText2Image
 
 REQUEST = os.environ.get("REQUEST", "")
 CFG = json.loads(pathlib.Path(REQUEST).read_text()) if REQUEST and pathlib.Path(REQUEST).exists() else {}
@@ -45,7 +45,7 @@ OUTDIR = pathlib.Path(os.environ.get("OUTDIR", "out"))
 
 
 def load_pipe():
-    factory = AutoPipelineForInpainting if (INIT and MASK_BOX) else (AutoPipelineForImage2Image if INIT else AutoPipelineForText2Image)
+    factory = AutoPipelineForImage2Image if INIT else AutoPipelineForText2Image
     kwargs = dict(torch_dtype=torch.float32)
     try:
         pipe = factory.from_pretrained(
@@ -77,29 +77,36 @@ def main():
     pipe = load_pipe()
     print(f"[paint] loaded in {time.time() - t0:.1f}s")
 
-    init_image = None
-    if INIT:
-        from PIL import Image
+    from PIL import Image
 
+    init_image = None
+    orig_image = None
+    if INIT:
         init_path = pathlib.Path(INIT)
         if not init_path.exists():
             raise SystemExit(f"[paint] init image not found: {init_path}")
         orig_image = Image.open(init_path).convert("RGB").resize((WIDTH, HEIGHT))
         init_image = orig_image
         print(f"[paint] img2img from {init_path} @ strength {STRENGTH}")
+        patch_box = None
         if MASK_BOX:
             from PIL import ImageDraw, ImageFilter
 
             x0, y0, x1, y1 = [float(v) for v in MASK_BOX.split(",")]
+            patch_box = (
+                max(0, int(x0 * WIDTH)),
+                max(0, int(y0 * HEIGHT)),
+                min(WIDTH, int(x1 * WIDTH)),
+                min(HEIGHT, int(y1 * HEIGHT)),
+            )
             mask_image = Image.new("L", (WIDTH, HEIGHT), 0)
             ImageDraw.Draw(mask_image).rounded_rectangle(
-                [int(x0 * WIDTH), int(y0 * HEIGHT), int(x1 * WIDTH), int(y1 * HEIGHT)],
+                [patch_box[0], patch_box[1], patch_box[2], patch_box[3]],
                 radius=int(0.02 * WIDTH),
                 fill=255,
             )
-            mask_soft = mask_image.filter(ImageFilter.GaussianBlur(8))
-            init_image = (orig_image, mask_soft)
-            print(f"[paint] inpaint box {MASK_BOX} — outside the box the original is pasted back verbatim")
+            mask_soft = mask_image.filter(ImageFilter.GaussianBlur(6))
+            print(f"[paint] edit box {MASK_BOX} -> {patch_box}: crop-and-patch, the plate is pasted back verbatim")
 
     base = SEED if SEED else random.randint(1, 2**31 - 1)
     manifest = {
@@ -130,16 +137,24 @@ def main():
             generator=gen,
         )
         if init_image is not None and MASK_BOX:
-            base, mask = init_image
-            call.update(image=base, mask_image=mask, strength=STRENGTH)
+            # render only the crop, then paste it back: the room, chair, desk and camera cannot drift
+            cw = patch_box[2] - patch_box[0]
+            ch = patch_box[3] - patch_box[1]
+            call.update(
+                image=orig_image.crop(patch_box).resize((cw - cw % 8, ch - ch % 8), Image.LANCZOS),
+                strength=STRENGTH,
+                width=cw - cw % 8,
+                height=ch - ch % 8,
+            )
+            piece = pipe(**call).images[0].resize((cw, ch), Image.LANCZOS)
+            image = orig_image.copy()
+            image.paste(piece, patch_box[:2], mask_soft.crop(patch_box))
         elif init_image is not None:
             call.update(image=init_image, strength=STRENGTH)
+            image = pipe(**call).images[0]
         else:
             call.update(width=WIDTH, height=HEIGHT)
-        image = pipe(**call).images[0]
-        if MASK_BOX:
-            # hard guarantee against room drift: the plate wins everywhere the mask is 0
-            image = Image.composite(image.convert("RGB"), orig_image, mask_soft)
+            image = pipe(**call).images[0]
         name = f"frame_{i:02d}_seed{seed}.png"
         image.save(OUTDIR / name)
         took = time.time() - t1
