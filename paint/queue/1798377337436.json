@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, bar censor, multiple views, curly hair, wavy hair, blonde, black hair",
+  "steps": "30",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "896",
+  "seed": "12001",
+  "count": "1",
+  "init": "public/art/canon/red_01.webp",
+  "strength": "0.85",
+  "mask_box": "",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, 21 years old, long straight copper-red hair, emerald green eyes, light freckles, pale skin, slim curvy figure, long legs, grey hoodie, sitting in a plain grey desk chair with legs crossed, hands on her knee, shy smile, blush, dorm room, warm lamp, city window, detailed",
+  "mask-box": "0.18,0.02,0.84,0.85",
+  "requested_at": "2026-12-27T13:15:37.436Z",
+  "out": "red_pose_cross"
+}
