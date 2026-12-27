@@ -105,7 +105,7 @@ def main():
                 radius=int(0.02 * WIDTH),
                 fill=255,
             )
-            mask_soft = mask_image.filter(ImageFilter.GaussianBlur(6))
+            mask_soft = mask_image.filter(ImageFilter.GaussianBlur(26))
             print(f"[paint] edit box {MASK_BOX} -> {patch_box}: crop-and-patch, the plate is pasted back verbatim")
 
     base = SEED if SEED else random.randint(1, 2**31 - 1)
