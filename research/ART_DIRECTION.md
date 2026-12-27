@@ -33,8 +33,13 @@ Canon pose + camera: `assets/g01.png` (selected), chest-up variant `assets/g02.p
 ## ROOM_ANCHOR selected: assets/h02.png -> research/bases/h02_ROOM_ANCHOR.png
 Layout to repeat in every cut (mirror-locked):
  left wall = retro poster + white shelf (paperbacks, trailing plant, two glass jars),
- amber dome lamp on the desk, black mic on boom arm upper-left, dark monitor back lower-left,
+ amber dome lamp on the desk, black mic on boom arm upper-left, no monitor in frame (camera = webcam above it),
  light wood desk edge across the bottom,
  right = narrow bed with grey blanket, tall window behind with thin white curtains,
  birch branches + grey panel block outside, deep blue evening.
 Every future frame uses images=[h02_ROOM_ANCHOR, f01_CANON_CHARACTER] + ENV_BLOCK verbatim.
+
+## Camera fix (dj, live)
+The monitor back must NOT sit in the foreground: it pushes the viewer out of the stream POV.
+Camera = the webcam on top of the monitor, so the screen is behind the lens. Keep only the desk
+edge, the mic boom and the lamp as foreground/mid anchors.
