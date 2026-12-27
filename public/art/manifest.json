@@ -218,19 +218,17 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "master": "public/art/canon/plate_i.webp",
-    "cozy": "public/art/canon/plate_j.webp",
-    "rejected": [
-      "plate_c",
-      "plate_d",
-      "plate_e"
-    ],
+    "master": "public/art/canon/frame_02.webp",
+    "clean": "public/art/canon/frame_01.webp",
+    "warm": "public/art/canon/frame_03.webp",
     "rules": [
-      "anime cel-shaded rendering, not photographic",
-      "webcam POV from above the monitor — the monitor itself is never in frame, only the desk edge at the bottom",
-      "one fixed room, only the pose changes",
-      "ordinary student wardrobe: oversized sweater/cardigan, plain tee, leggings, socks — no gaming chair, no RGB, no cat-ear headset, no branded streamer kit"
+      "viewer POV through the stream: webcam above the monitor, monitor never in frame",
+      "keyboard cropped bottom-left, mouse bottom-right, neither overlapping her",
+      "she is centred and fully visible head to feet",
+      "UI lives only at the borders: chat column left, LIVE badge top-right, name bar bottom",
+      "anime cel-shaded rendering",
+      "one fixed room — only the pose changes"
     ],
-    "inpaint": "--init public/art/canon/plate_i.webp --mask-box 0.26,0.05,0.74,0.86"
+    "inpaint": "--init public/art/canon/frame_02.webp --mask-box 0.24,0.03,0.78,0.88"
   }
 }
