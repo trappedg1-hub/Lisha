@@ -1,5 +1,7 @@
 node_modules/
 dist/
+docs/pdf/
 *.js
 !tools/*.mjs
+!middleware.js
 .DS_Store

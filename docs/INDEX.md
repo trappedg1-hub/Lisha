@@ -17,6 +17,7 @@
 - fabric_rendering.md — material-rendering reference (non-explicit).
 - balance.csv — placeholder tuning table.
 - CREDITS.md, QA.md.
+- DEPLOY_VERCEL.md — Vercel/Pages deploy paths, PDF paths, image-reference rules (checker-enforced), corrected against the actual Vite build.
 
 ## Missing — awaiting resend from owner
 - [ ] ADDENDUM v1.1 — MISSING (not in /docs).
