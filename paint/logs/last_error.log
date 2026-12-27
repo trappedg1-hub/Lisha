@@ -1,0 +1,61 @@
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+[transformers] `Siglip2ImageProcessor` requires torchvision (not installed); falling back to `Siglip2ImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `Siglip2ImageProcessorPil` directly to silence this warning.
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+[paint] stablediffusionapi/abyssorangemix3-aom3 704x960 steps=26 cfg=6.5 count=1
+[paint] prompt: masterpiece, best quality, anime CG illustration, cel shaded, clean flat colours, sharp lineart, 1girl, solo, bare shoulders, topless, medium breasts, nipples, bare chest, pale skin, blush
+httpx2.HTTPStatusError: Client error '401 Unauthorized' for url 'https://huggingface.co/stablediffusionapi/abyssorangemix3-aom3/resolve/main/model_index.json'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/configuration_utils.py", line 414, in load_config
+    config_file = hf_hub_download(
+                  ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 277, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1081, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1228, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 2021, in _raise_on_head_call_error
+    raise head_call_error
+huggingface_hub.errors.RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-6b314202-5d4185df0899029129afbee0;ca7db3d2-23a4-4c62-a2e4-3172af4d98e6)
+
+Repository Not Found for url: https://huggingface.co/stablediffusionapi/abyssorangemix3-aom3/resolve/main/model_index.json.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions.
+For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Invalid username or password.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/Lisha/Lisha/.github/paint/generate.py", line 170, in <module>
+    main()
+  File "/home/runner/work/Lisha/Lisha/.github/paint/generate.py", line 78, in main
+    pipe = load_pipe()
+           ^^^^^^^^^^^
+  File "/home/runner/work/Lisha/Lisha/.github/paint/generate.py", line 52, in load_pipe
+    pipe = factory.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/pipelines/auto_pipeline.py", line 836, in from_pretrained
+    config = cls.load_config(pretrained_model_or_path, **load_config_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/diffusers/configuration_utils.py", line 429, in load_config
+    raise EnvironmentError(
+OSError: stablediffusionapi/abyssorangemix3-aom3 is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo with `token` or log in with `hf auth login`.
