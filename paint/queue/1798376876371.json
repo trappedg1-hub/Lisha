@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views",
+  "steps": "30",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "896",
+  "seed": "9102",
+  "count": "1",
+  "init": "public/art/canon/frame_02.webp",
+  "strength": "0.88",
+  "mask_box": "",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, 21 years old, long silver hair, violet eyes, grey hoodie, leaning forward in a plain grey desk chair, elbows on knees, chin on hand, looking into the camera, blush, dorm room, warm lamp, detailed",
+  "mask-box": "0.24,0.03,0.78,0.88",
+  "requested_at": "2026-12-27T13:07:56.371Z",
+  "out": "pose_lean"
+}
