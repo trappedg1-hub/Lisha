@@ -14,3 +14,18 @@
 - **Heroine is fully visible in the swivel chair** - head to knees/feet, not a chest-up crop.
 - **Canon face + style + maturity = the frame dj selected: `f01`** ->
   `research/bases/f01_CANON_CHARACTER.png`. All new frames must reference it.
+
+## ROOM LOCK (dj)
+The dorm must be **identical in every frame** - same props in same places - so the cutscene reads
+as one room, not a random background per pose. Reuse `ENV_BLOCK` verbatim, never paraphrase it.
+
+ENV_BLOCK (locked, byte-identical):
+"Room: a small tidy student dorm room, off-white plaster wall, one retro film poster pinned on the
+left wall, a white wall shelf above it with paperback books, a potted plant and two glass jars, a
+narrow single bed with a grey blanket against the right wall, a tall window behind her with thin
+white curtains, bare birch branches and grey panel apartment blocks outside, deep blue evening
+light, a warm amber desk lamp on the left, a black microphone on a boom arm at the upper left, the
+dark back of a monitor in the lower-left foreground, light wood desk edge across the bottom of the
+frame."
+
+Canon pose + camera: `assets/g01.png` (selected), chest-up variant `assets/g02.png`.
