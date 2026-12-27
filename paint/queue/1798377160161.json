@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, bar censor, multiple views",
+  "steps": "30",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "896",
+  "seed": "11003",
+  "count": "1",
+  "init": "public/art/canon/frame_08.webp",
+  "strength": "0.86",
+  "mask_box": "",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, 21 years old, long silver-lavender hair, violet eyes, fully nude, topless, medium breasts, nipples, sitting in a plain grey desk chair, knees together, one arm across her chest, shy and embarrassed, blush, dorm room, warm lamp, city window, detailed skin",
+  "mask-box": "0.16,0.02,0.86,0.79",
+  "requested_at": "2026-12-27T13:12:40.161Z",
+  "out": "pose_nude"
+}
