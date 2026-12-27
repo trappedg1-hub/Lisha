@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 """Build assets/manifest.json from the curated bases: id, file, aspect, notes."""
 import json, pathlib, sys
-try:
-    from PIL import Image
-except ImportError:
-    Image = None
+import subprocess
+
+def size(path):
+    """ImageMagick identify - no Pillow dependency in the sandbox."""
+    try:
+        out = subprocess.run(["identify", "-format", "%w %h", str(path)],
+                             capture_output=True, text=True).stdout.split()
+        return int(out[0]), int(out[1])
+    except Exception:
+        return 0, 0
 
 BASES = pathlib.Path("research/bases")
 OUT = pathlib.Path("assets/manifest.json")
@@ -23,10 +29,7 @@ NOTES = {
 
 rows = []
 for p in sorted(BASES.glob("*.png")):
-    w = h = 0
-    if Image:
-        with Image.open(p) as im:
-            w, h = im.size
+    w, h = size(p)
     rows.append({
         "id": p.stem,
         "file": f"research/bases/{p.name}",
