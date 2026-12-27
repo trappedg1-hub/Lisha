@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, bar censor, multiple views",
+  "steps": "30",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "896",
+  "seed": "11002",
+  "count": "1",
+  "init": "public/art/canon/frame_08.webp",
+  "strength": "0.86",
+  "mask_box": "",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, 21 years old, long silver-lavender hair, violet eyes, grey hoodie open, white tank top, leaning back in a plain grey desk chair laughing quietly with a hand over her mouth, blush, dorm room, warm lamp, city window, detailed",
+  "mask-box": "0.16,0.02,0.86,0.79",
+  "requested_at": "2026-12-27T13:12:28.479Z",
+  "out": "pose_laugh"
+}
