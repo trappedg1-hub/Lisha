@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views, chromatic aberration",
+  "steps": "28",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "896",
+  "seed": "6101",
+  "count": "1",
+  "init": "public/art/canon/plate_a.webp",
+  "strength": "0.95",
+  "mask_box": "",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, long silver hair, violet eyes, cat ear headphones, grey oversized hoodie, sitting in a black and pink gaming chair leaning back, one leg crossed over the other knee, hands behind her head, shy smile, blush, dorm room, pink LED strip, warm lamp, detailed skin",
+  "mask-box": "0.24,0.05,0.76,0.93",
+  "requested_at": "2026-12-27T12:59:43.694Z",
+  "out": "pose_recline"
+}
