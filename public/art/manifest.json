@@ -221,22 +221,24 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "master": "public/art/canon/final_c.webp",
+    "master": "public/art/canon/final_b.webp",
     "alt": [
       "public/art/canon/final_a.webp",
-      "public/art/canon/final_b.webp"
+      "public/art/canon/final_c.webp"
     ],
-    "camera": "webcam POV, low and slightly left, at desk height",
+    "camera": "webcam POV, low near desk level, slightly left of centre — locked to master plate",
     "rules": [
-      "cheap black-and-red gaming chair, high back, worn, no logos — never swap for an armchair or office chair",
+      "CANON LOCKED to final_b.webp — room, chair, camera, lighting and desk are immutable",
+      "every new frame is inpainted ON TOP of final_b.webp on the farm; text-to-image is banned from here on",
+      "cheap black-and-red faux-leather gaming chair, tall back, worn, no logos — never an armchair or office chair",
       "viewer POV through the stream; monitor never in frame",
-      "one level desk edge: realistic mechanical keyboard left, realistic mouse right, both on the same plane",
-      "she is centred and fully visible; exactly two legs, two feet, two socks",
+      "one level desk edge: realistic mechanical keyboard left, realistic mouse right, same plane",
+      "exactly two legs, two feet, two socks",
       "long straight copper-red hair (no curls), emerald green eyes, freckles, slim curvy figure, long legs",
-      "dorm room, minimal: plain wall, narrow single bed, radiator under a night window, thin curtains, laminate floor, one lamp, rug",
+      "cramped dorm room: plain wall, narrow single bed, radiator under a night window, thin curtains, laminate floor, rug, lamp",
       "no text or lettering anywhere",
-      "room and chair never change; only pose, clothes and position do"
+      "only pose, clothes and body position may change"
     ],
-    "inpaint": "--init public/art/canon/final_c.webp --mask-box 0.27,0.02,0.75,0.87"
+    "inpaint": "--init public/art/canon/final_b.webp --mask-box 0.25,0.02,0.80,0.80 --strength 0.78"
   }
 }
