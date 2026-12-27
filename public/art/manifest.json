@@ -2,7 +2,9 @@
   "character": {
     "name": "Nyxie",
     "real": "Yumi Kalen",
-    "age": 23,
+    "age": 21,
+    "role": "student, novice streamer, streams from her dorm room",
+    "region": "CIS",
     "note": "fictional adult, consensual, runs every scene"
   },
   "generated": "2026-12-27",
@@ -217,13 +219,18 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "look": "silver-lavender hair, violet eyes, cat-ear headphones, black/pink gaming chair, neon pink bedroom, webcam POV from the monitor",
-    "files": [
+    "look": "silver-lavender hair, violet eyes, cat-ear headphones, black/pink gaming chair, dorm room with bunk bed, poster wall, fairy lights, radiator; glossy cel-shaded anime CG",
+    "master": "public/art/canon/pov_stream_01.webp",
+    "alt": [
+      "public/art/canon/pov_stream_02.webp",
+      "public/art/canon/pov_stream_03.webp"
+    ],
+    "legacy": [
       "public/art/canon/nyxie_canon_pov.webp",
       "public/art/canon/nyxie_canon_lean.webp",
       "public/art/canon/nyxie_canon_sheet.webp",
       "public/art/canon/nyxie_canon_over.webp"
     ],
-    "usage": "canon_pov is the master reference; feed it to tools/gen/paint.mjs --init for every farm render so the chair, room and style stay locked"
+    "usage": "audience POV of the stream. pov_stream_01 is the canon master — pass --init with it so every farm render keeps the chair, room, lighting and style"
   }
 }
