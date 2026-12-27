@@ -1,0 +1,14 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views",
+  "steps": "24",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "960",
+  "seed": "2003",
+  "count": "1",
+  "prompt": "masterpiece, best quality, absurdres, 1girl, solo, long silver hair, cat ear headphones, from behind, nude, looking back over shoulder, arched back, blush, neon pink bedroom, cyan rim light, detailed skin, anime CG",
+  "requested_at": "2026-12-27T12:20:09.298Z",
+  "out": "nyxie_rear"
+}
