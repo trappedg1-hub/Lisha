@@ -1,0 +1,20 @@
+{
+  "scene": "stream_night_01",
+  "character": "valeria",
+  "framing": "16:9 webcam POV, blue hour, amber key, microphone at left",
+  "beats": [
+    { "id": "beat_01", "frame": "research/bases/d02_SOFA_SPREAD_LEGS.png", "shot": "wide, sofa by the window", "line": "Ты остался? Хорошо. Я тоже не собиралась выключать камеру." },
+    { "id": "beat_02", "frame": "research/bases/b12_BACK_BARE_HIPS_SELECTED.png", "shot": "back view over shoulder", "line": "Не подходи. Сиди там, где сидишь, и смотри." },
+    { "id": "beat_03", "frame": "research/bases/d01_ON_ALL_FOURS_SEAT.png", "shot": "chair, arched back", "line": "Микрофон слева — слышишь, как дышу?" },
+    { "id": "beat_04", "frame": "research/bases/c04_LEAN_FORWARD_STRAPS_DOWN.png", "shot": "desk edge, straps down", "line": "Стрим можно выключить. Камеру — нет." },
+    { "id": "beat_05", "frame": "research/bases/c03_WEBCAM_CLOSEUP_CHEST.png", "shot": "close on the lens", "line": "Ближе не получится. Я и так уже слишком близко." },
+    { "id": "beat_06", "frame": "research/bases/b08_KNEEL_SIDE_SEXY.png", "shot": "kneeling sideways", "line": "Один кадр. Один, и я закрываю эфир." }
+  ],
+  "letterboxed_sources": [
+    { "id": "z62_SELECTED", "original": "research/bases/z62_SELECTED.png", "fit_16x9": "assets/frames/z62_SELECTED.png" },
+    { "id": "stl01", "original": "research/bases/stl01.png", "fit_16x9": "assets/frames/stl01.png" },
+    { "id": "IMG_4362", "original": "research/bases/IMG_4362.png", "fit_16x9": "assets/frames/IMG_4362.png" },
+    { "id": "IMG_4364", "original": "research/bases/IMG_4364.png", "fit_16x9": "assets/frames/IMG_4364.png" },
+    { "id": "IMG_4365", "original": "research/bases/IMG_4365.png", "fit_16x9": "assets/frames/IMG_4365.png" }
+  ]
+}
