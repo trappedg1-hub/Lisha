@@ -58,6 +58,14 @@ if (!args.prompt) {
 const stamp = Date.now();
 const outName = args.out || `paint_${stamp.toString(36)}`;
 const request = { ...DEFAULTS, ...args, out: outName, requested_at: new Date(stamp).toISOString() };
+// the farm reads `mask_box` (snake_case); accept --mask-box from the CLI and normalise it
+if (request['mask-box'] !== undefined) {
+  request.mask_box = request['mask-box'];
+  delete request['mask-box'];
+}
+if (request.init && request.strength && !request.mask_box) {
+  console.warn('[paint] WARNING: img2img without --mask-box will repaint the WHOLE frame (room drift).');
+}
 for (const k of ['branch', 'wait', 'dest', 'out']) delete request[k];
 request.out = outName;
 
