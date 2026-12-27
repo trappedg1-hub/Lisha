@@ -29,3 +29,12 @@ dark back of a monitor in the lower-left foreground, light wood desk edge across
 frame."
 
 Canon pose + camera: `assets/g01.png` (selected), chest-up variant `assets/g02.png`.
+
+## ROOM_ANCHOR selected: assets/h02.png -> research/bases/h02_ROOM_ANCHOR.png
+Layout to repeat in every cut (mirror-locked):
+ left wall = retro poster + white shelf (paperbacks, trailing plant, two glass jars),
+ amber dome lamp on the desk, black mic on boom arm upper-left, dark monitor back lower-left,
+ light wood desk edge across the bottom,
+ right = narrow bed with grey blanket, tall window behind with thin white curtains,
+ birch branches + grey panel block outside, deep blue evening.
+Every future frame uses images=[h02_ROOM_ANCHOR, f01_CANON_CHARACTER] + ENV_BLOCK verbatim.
