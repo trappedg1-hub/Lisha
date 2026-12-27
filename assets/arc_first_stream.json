@@ -39,6 +39,27 @@
       "shot": "legs stretched along the seat toward the webcam, hoodie as a dress, bare feet to the lens",
       "chat": "ножки, я так и знал",
       "state": "градус растёт"
+    },
+    {
+      "n": 6,
+      "frame": "research/bases/u01_BEAT6_LEGS_CROSSED.png",
+      "shot": "both legs along the seat to the lens, ankles crossed, hands in her hair",
+      "chat": "а ну-каShow legs... вот так",
+      "state": "день 1, градус"
+    },
+    {
+      "n": 7,
+      "frame": "research/bases/u02_BEAT7_LEG_STRAIGHT_OUT.png",
+      "shot": "one bare leg stretched straight at the camera, leaning back on both sleeves",
+      "chat": "линия ноги, я умер",
+      "state": "день 1, градус"
+    },
+    {
+      "n": 8,
+      "frame": "research/bases/u03_BEAT8_LEGS_UP.png",
+      "shot": "lying back, legs raised and crossed at the ankles toward the webcam",
+      "chat": "чат: ещё выше",
+      "state": "день 1, градус"
     }
   ],
   "prop_lock": "keyboard bottom-left, mouse bottom-center, webcam fixed above monitor, wide framing",
@@ -58,5 +79,6 @@
     9,
     10
   ],
-  "rule": "10 poses per costume; day 1 costume = the grey hoodie, beats 1-10"
+  "rule": "10 poses per costume; day 1 costume = the grey hoodie, beats 1-10",
+  "accepted_poses": 8
 }
