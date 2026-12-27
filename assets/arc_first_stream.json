@@ -25,6 +25,14 @@
       "shot": "hoodie off one shoulder, pulling the hem down",
       "chat": "плечи уже открыла, дальше то",
       "state": "тепло"
+    },
+    {
+      "n": 4,
+      "frame": "research/bases/s07_BEAT4_HOODIE_OFF_SHOULDER.png",
+      "shot": "hoodie slid off both shoulders, one knee up, bare thigh",
+      "chat": "ааа, плечи полетели",
+      "state": "разогрев"
     }
-  ]
+  ],
+  "prop_lock": "keyboard bottom-left, mouse bottom-center, webcam fixed above monitor, wide framing"
 }

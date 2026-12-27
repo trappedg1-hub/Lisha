@@ -50,3 +50,11 @@ bottom edge of the frame, cut off by it, softly out of focus, occupying only the
 They must never cover her body - silhouette stays clean from head to knees.
 DESK_PROPS = "a dark low-profile keyboard and a mouse at the very bottom edge of the frame,
 partially cropped by the frame, slightly out of focus, in front of nothing but the desk surface"
+
+## PROP_LOCK (measured on h02/h06/h08, verified in s07)
+Verbatim clause for every future frame:
+"the light wood desk edge crosses the bottom of the frame, a dark low-profile keyboard sits in the
+bottom-left corner angled slightly, a black mouse lies to its right at the bottom-center edge, both
+cropped by the frame and softly out of focus; the webcam is fixed on top of the monitor, no monitor
+in frame, wide framing showing her whole body and the base of the chair"
+Camera distance must not creep closer - full body + chair base stay visible.
