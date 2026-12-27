@@ -1,0 +1,52 @@
+# CANON PROMPT LOCK — StreamNest / Nyxie (Yumi Kalen)
+
+Правило: **ни один кадр не собирается заново**. Каждый промпт = `STYLE` + `CAMERA` + `ROOM` +
+`CHARACTER` + `ANATOMY` + `[STATE]` + `[POSE]` + `[NO TEXT]` — блоки вставляются **дословно**,
+меняются только последние два. Любая правка блоков = новая версия канона, старые кадры устаревают.
+
+## STYLE (дословно)
+Ultra-detailed anime CG illustration, crisp black lineart, sharp focus, high contrast, clean cel
+shading with glossy highlights, subtle rim light.
+
+## CAMERA (дословно)
+CAMERA locked: viewer POV through her webcam, low near desk level, slightly left of centre, she is
+centred head to feet. Bottom edge: one level light-wood desk, realistic mechanical keyboard left,
+realistic mouse right, both on the same plane.
+
+## ROOM (дословно)
+She sits in a cheap black-and-red faux-leather gaming chair, tall back, no logo. Room: plain plaster
+wall, narrow single bed with plaid duvet left, old white radiator under a night window with thin
+curtains right, laminate floor, woven rug, one warm lamp.
+
+## CHARACTER (дословно)
+21-year-old student, long straight copper-red hair to her waist, emerald green eyes, light freckles,
+pale skin, slim curvy figure, long legs, white camisole, black leggings.
+
+## ANATOMY (дословно)
+Anatomically correct, exactly two legs and two feet, five fingers per hand.
+
+## NO TEXT (дословно)
+No text, no lettering, no logos. 3:4 portrait
+
+## Что НЕЛЬЗЯ менять
+- камера: только наш POV через вебку, низко, чуть слева. Монитор в кадре никогда.
+- мебель: дешёвое чёрно-красное геймерское кресло, не офисное и не «бабушкино».
+- комната: одна и та же, без полок, плакатов и лишних растений.
+- она: 21, прямые медные волосы до пояса (без кудрей), зелёные глаза, веснушки.
+- никаких надписей, логотипов, субтитров, UI и названий городов.
+
+## Continuity ledger (что снято — то снято)
+Снятая вещь не возвращается и лежит на виду: на столе, на подлокотнике кресла, на полу.
+Каждый следующий кадр объявляет состояние в блоке `STATE`.
+
+День 1 (10 сабов, стесняется):
+1. всё надето — кардиган, камисоль, легинсы, оба носка
+2. всё надето — кардиган открыт
+3. кардиган снят → сложен на подлокотнике
+4. один носок снят → лежит на столе у клавиатуры
+5. оба носка сняты → лежат парой на столе, она босиком
+6. камисоль спущена с одного плеча, вторая лямка держится рукой
+7. повернулась спиной, камисоль держится на локтях
+8. тянется к столу — камисоль съезжает, прикрывается рукой
+9. легинсы спущены до колен, бёдра открыты, всё остальное как в 8
+10. стягивает камисоль совсем — прикрывается руками, уши горят
