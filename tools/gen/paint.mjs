@@ -23,6 +23,9 @@ const DEFAULTS = {
   height: '960',
   seed: '0',
   count: '1',
+  init: '',
+  strength: '0.55',
+  mask_box: '',
 };
 
 const gh = (args) => execFileSync('gh', args, { encoding: 'utf8' });
