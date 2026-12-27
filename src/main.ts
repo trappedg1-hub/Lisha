@@ -146,13 +146,16 @@ function renderGame() {
 
   // Fake chat ticker (placeholder lines, all adults, non-explicit)
   let ci = 0;
-  setInterval(() => {
+  function pushChatLine() {
     const line = document.createElement('div');
     line.className = 'chat-line';
     line.textContent = CHAT_LINES[ci++ % CHAT_LINES.length];
     chat.appendChild(line);
     while (chat.children.length > 6) chat.firstChild?.remove();
-  }, 2500);
+  }
+  // Seed the panel so first paint never shows an empty stream
+  for (let i = 0; i < 3; i++) pushChatLine();
+  setInterval(pushChatLine, 2500);
 
   // Game tick: 10 Hz economy, autosave every 10s
   let last = performance.now();
