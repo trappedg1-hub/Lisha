@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, missing limbs, fused legs, three legs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, logos, censored, mosaic censoring, bar censor, curly hair, wavy hair, photorealistic, 3d, blurry, smear, noise, sparkles",
+  "steps": "34",
+  "guidance": "6.5",
+  "width": "704",
+  "height": "960",
+  "seed": "18001",
+  "count": "1",
+  "init": "public/art/canon/final_b.webp",
+  "strength": "0.95",
+  "mask_box": "0.34,0.20,0.68,0.50",
+  "feather": "40",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, clean flat colours, sharp lineart, 1girl, solo, slim curvy figure, bare shoulders, topless, medium breasts, nipples, bare chest, pale skin, blush",
+  "requested_at": "2026-12-27T16:47:18.409Z",
+  "out": "q_nude_torso"
+}
