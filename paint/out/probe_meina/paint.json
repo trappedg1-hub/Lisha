@@ -1,0 +1,20 @@
+{
+  "model": "Meina/MeinaMix_V11",
+  "lora": null,
+  "prompt": "masterpiece, best quality, 1girl, solo, long silver hair, violet eyes, cat ear headphones, nude, medium breasts, nipples, neon pink bedroom, cyan rim light, detailed skin, anime CG",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views",
+  "steps": 12,
+  "guidance": 6.5,
+  "width": 512,
+  "height": 768,
+  "init": null,
+  "strength": null,
+  "base_seed": 3101,
+  "frames": [
+    {
+      "file": "frame_00_seed3101.png",
+      "seed": 3101,
+      "seconds": 200.0
+    }
+  ]
+}
