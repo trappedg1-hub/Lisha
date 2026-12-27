@@ -222,10 +222,7 @@
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
     "master": "public/art/canon/final_b.webp",
-    "alt": [
-      "public/art/canon/final_a.webp",
-      "public/art/canon/final_c.webp"
-    ],
+    "alt": [],
     "camera": "webcam POV, low near desk level, slightly left of centre — locked to master plate",
     "rules": [
       "CANON LOCKED to final_b.webp — room, chair, camera, lighting and desk are immutable",
@@ -239,6 +236,7 @@
       "no text or lettering anywhere",
       "only pose, clothes and body position may change"
     ],
-    "inpaint": "--init public/art/canon/final_b.webp --mask-box 0.25,0.02,0.80,0.80 --strength 0.78"
+    "inpaint": "--init public/art/canon/final_b.webp --mask-box 0.25,0.02,0.80,0.80 --strength 0.78",
+    "note": "the ONLY plate in canon — every other frame was the same image family and has been removed"
   }
 }
