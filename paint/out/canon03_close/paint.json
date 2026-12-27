@@ -1,0 +1,20 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": null,
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, long silver hair, cat ear headphones, upper body, leaning on the desk toward the webcam, tank top pulled low, no bra, deep cleavage, blush, dorm room, neon light, detailed skin",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views, chromatic aberration",
+  "steps": 26,
+  "guidance": 6.5,
+  "width": 640,
+  "height": 896,
+  "init": "public/art/canon/pov_stream_03.webp",
+  "strength": 0.58,
+  "base_seed": 5103,
+  "frames": [
+    {
+      "file": "frame_00_seed5103.png",
+      "seed": 5103,
+      "seconds": 812.2
+    }
+  ]
+}
