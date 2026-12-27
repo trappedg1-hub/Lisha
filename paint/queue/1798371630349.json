@@ -1,0 +1,14 @@
+{
+  "model": "segmind/tiny-sd",
+  "lora": "",
+  "negative": "",
+  "steps": "2",
+  "guidance": "0",
+  "width": "384",
+  "height": "384",
+  "seed": "0",
+  "count": "1",
+  "prompt": "a neon sign that reads test",
+  "requested_at": "2026-12-27T11:40:30.349Z",
+  "out": "smoke"
+}
