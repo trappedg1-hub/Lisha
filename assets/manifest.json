@@ -3,8 +3,27 @@
     1920,
     1080
   ],
-  "count": 10,
+  "count": 11,
   "items": [
+    {
+      "id": "h08",
+      "source": "research/bases/h08_BEAT_LEG_OVER_ARM.png",
+      "frame": "assets/frames/h08.png",
+      "source_size": [
+        2816,
+        1584
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": "beat_01",
+      "shot": "opener: reclined, one leg over the armrest, whole body",
+      "line": "Опять ты последний. Я уже думала, ты не придёшь.",
+      "style_ref": false
+    },
     {
       "id": "h06",
       "source": "research/bases/h06_BEAT_KNEES_UP.png",
@@ -19,9 +38,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_01",
-      "shot": "reclined, knees up on the seat",
-      "line": "Опять ты последний. Я уже думала, ты не придёшь.",
+      "beat": "beat_02",
+      "shot": "knees up on the seat",
+      "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания.",
       "style_ref": false
     },
     {
@@ -38,9 +57,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_02",
+      "beat": "beat_03",
       "shot": "leaning, chin on hand",
-      "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания.",
+      "line": "Микрофон слева, ты в наушниках. Слышишь, как я дышу?",
       "style_ref": false
     },
     {
@@ -57,9 +76,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_03",
+      "beat": "beat_04",
       "shot": "anchor wide, same room",
-      "line": "Вот так и сиди. Мне так удобно, тебе - полезно.",
+      "line": "Вот так и сиди. Мне удобно, тебе полезно.",
       "style_ref": false
     },
     {

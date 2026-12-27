@@ -13,7 +13,7 @@ MANIFEST = pathlib.Path("assets/manifest.json")
 SCENE = pathlib.Path("assets/scene_stream.json")
 
 CURATED = [
-    "h06_BEAT_KNEES_UP", "h07_BEAT_CHIN_ON_HAND", "h02_ROOM_ANCHOR", "h03_ROOM_POSE_B",
+    "h08_BEAT_LEG_OVER_ARM", "h06_BEAT_KNEES_UP", "h07_BEAT_CHIN_ON_HAND", "h02_ROOM_ANCHOR", "h03_ROOM_POSE_B",
     "g01_ROOM_WIDE", "f01_CANON_CHARACTER",
     "d02_SOFA_SPREAD_LEGS", "b12_BACK_BARE_HIPS_SELECTED", "b08_KNEEL_SIDE_SEXY",
     "z53_STYLELOCK_REF_WIN",

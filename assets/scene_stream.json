@@ -7,21 +7,27 @@
   "beats": [
     {
       "id": "beat_01",
-      "frame": "research/bases/h06_BEAT_KNEES_UP.png",
-      "shot": "reclined, knees up on the seat",
+      "frame": "research/bases/h08_BEAT_LEG_OVER_ARM.png",
+      "shot": "opener: reclined, one leg over the armrest, whole body",
       "line": "Опять ты последний. Я уже думала, ты не придёшь."
     },
     {
       "id": "beat_02",
-      "frame": "research/bases/h07_BEAT_CHIN_ON_HAND.png",
-      "shot": "leaning, chin on hand",
+      "frame": "research/bases/h06_BEAT_KNEES_UP.png",
+      "shot": "knees up on the seat",
       "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания."
     },
     {
       "id": "beat_03",
+      "frame": "research/bases/h07_BEAT_CHIN_ON_HAND.png",
+      "shot": "leaning, chin on hand",
+      "line": "Микрофон слева, ты в наушниках. Слышишь, как я дышу?"
+    },
+    {
+      "id": "beat_04",
       "frame": "research/bases/h02_ROOM_ANCHOR.png",
       "shot": "anchor wide, same room",
-      "line": "Вот так и сиди. Мне так удобно, тебе - полезно."
+      "line": "Вот так и сиди. Мне удобно, тебе полезно."
     }
   ],
   "retired_outdoor_frames": [
