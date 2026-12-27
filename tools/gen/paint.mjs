@@ -26,6 +26,7 @@ const DEFAULTS = {
   init: '',
   strength: '0.55',
   mask_box: '',
+  feather: '26',
 };
 
 const gh = (args) => execFileSync('gh', args, { encoding: 'utf8' });

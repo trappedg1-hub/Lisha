@@ -41,6 +41,7 @@ COUNT = int(cfg("count", 1))
 INIT = str(cfg("init", "")).strip()
 STRENGTH = float(cfg("strength", 0.55))
 MASK_BOX = str(cfg("mask_box", "")).strip()  # "x0,y0,x1,y1" as fractions of the frame
+FEATHER = int(cfg("feather", 26))  # blur radius of the patch edge, in pixels
 OUTDIR = pathlib.Path(os.environ.get("OUTDIR", "out"))
 
 
@@ -102,11 +103,11 @@ def main():
             mask_image = Image.new("L", (WIDTH, HEIGHT), 0)
             ImageDraw.Draw(mask_image).rounded_rectangle(
                 [patch_box[0], patch_box[1], patch_box[2], patch_box[3]],
-                radius=int(0.02 * WIDTH),
+                radius=int(0.01 * WIDTH),
                 fill=255,
             )
-            mask_soft = mask_image.filter(ImageFilter.GaussianBlur(26))
-            print(f"[paint] edit box {MASK_BOX} -> {patch_box}: crop-and-patch, the plate is pasted back verbatim")
+            mask_soft = mask_image.filter(ImageFilter.GaussianBlur(FEATHER))
+            print(f"[paint] edit box {MASK_BOX} -> {patch_box} feather={FEATHER}: crop-and-patch, the plate is pasted back verbatim")
 
     base = SEED if SEED else random.randint(1, 2**31 - 1)
     manifest = {
