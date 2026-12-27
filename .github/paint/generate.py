@@ -42,6 +42,7 @@ INIT = str(cfg("init", "")).strip()
 STRENGTH = float(cfg("strength", 0.55))
 MASK_BOX = str(cfg("mask_box", "")).strip()  # "x0,y0,x1,y1" as fractions of the frame
 FEATHER = int(cfg("feather", 26))  # blur radius of the patch edge, in pixels
+PROTECT = str(cfg("protect", "")).strip()  # "x0,y0,x1,y1;x0,y0,x1,y1" — boxes forced back to the plate
 OUTDIR = pathlib.Path(os.environ.get("OUTDIR", "out"))
 
 
@@ -156,6 +157,17 @@ def main():
         else:
             call.update(width=WIDTH, height=HEIGHT)
             image = pipe(**call).images[0]
+        if PROTECT and orig_image is not None:
+            for box in [b for b in PROTECT.split(";") if b.strip()]:
+                px0, py0, px1, py1 = [float(v) for v in box.split(",")]
+                rect = (
+                    max(0, int(px0 * WIDTH)),
+                    max(0, int(py0 * HEIGHT)),
+                    min(WIDTH, int(px1 * WIDTH)),
+                    min(HEIGHT, int(py1 * HEIGHT)),
+                )
+                image.paste(orig_image.crop(rect), rect)
+            print(f"[paint] protected {PROTECT} — those regions are the plate verbatim")
         name = f"frame_{i:02d}_seed{seed}.png"
         image.save(OUTDIR / name)
         took = time.time() - t1
