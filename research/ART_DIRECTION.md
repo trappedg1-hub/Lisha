@@ -43,3 +43,10 @@ Every future frame uses images=[h02_ROOM_ANCHOR, f01_CANON_CHARACTER] + ENV_BLOC
 The monitor back must NOT sit in the foreground: it pushes the viewer out of the stream POV.
 Camera = the webcam on top of the monitor, so the screen is behind the lens. Keep only the desk
 edge, the mic boom and the lamp as foreground/mid anchors.
+
+## Desk props (dj)
+Realistic stream frame: a low-profile keyboard and a mouse live on the desk, pushed to the very
+bottom edge of the frame, cut off by it, softly out of focus, occupying only the bottom fifth.
+They must never cover her body - silhouette stays clean from head to knees.
+DESK_PROPS = "a dark low-profile keyboard and a mouse at the very bottom edge of the frame,
+partially cropped by the frame, slightly out of focus, in front of nothing but the desk surface"
