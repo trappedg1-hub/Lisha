@@ -48,3 +48,8 @@ props. Heat comes from leg geometry and line, not from new clothes.
 | 8 | both feet up on the armrest, knee triangle open to the lens, hoodie hem sliding high | the fan-favourite angle |
 | 9 | legs lifted along the chair backrest, feet near the headrest, back arched | the aesthetic "upside" pose |
 | 10 | legs straight at the viewer, feet close to the frame edge, chin up, eyes on the lens | finale of the first stream |
+
+## Production rule (dj)
+**10 poses per day-arc, 10 poses per costume.** Day 1 = the grey hoodie: beats 1-10 all in that one
+garment, no costume change inside the day. The black tulle set (h02/h06/h07/h08) is a separate
+costume and gets its own 10 later.
