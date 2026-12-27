@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Nyxie paint farm — CPU text-to-image on a GitHub runner.
 
-No safety checker is instantiated: this job renders our own fictional adult character
-(Nyxie / Yumi Kalen, 23, consensual, in-game). Every setting comes from workflow inputs
-so a run is reproducible from `gh run view` alone.
+Reads a request json (see paint/queue/*.json) or workflow_dispatch env, renders with an open
+checkpoint, and writes PNGs + a manifest for the artifact upload.
+
+No safety checker is instantiated. This job renders our own fictional adult character
+(Nyxie / Yumi Kalen, 23, consenting, in-game) — there is no third-party content policy in the
+model path; whatever the checkpoint can draw, it draws.
 """
 import json
 import os
@@ -14,34 +17,47 @@ import time
 import torch
 from diffusers import AutoPipelineForText2Image
 
-MODEL = os.environ["MODEL"]
-LORA = os.environ.get("LORA", "").strip()
-PROMPT = os.environ["PROMPT"]
-NEGATIVE = os.environ.get("NEGATIVE", "")
-STEPS = int(os.environ.get("STEPS", "24"))
-GUIDANCE = float(os.environ.get("GUIDANCE", "6.5"))
-WIDTH = int(os.environ.get("WIDTH", "640"))
-HEIGHT = int(os.environ.get("HEIGHT", "960"))
-SEED = int(os.environ.get("SEED", "0"))
-COUNT = int(os.environ.get("COUNT", "1"))
+REQUEST = os.environ.get("REQUEST", "")
+CFG = json.loads(pathlib.Path(REQUEST).read_text()) if REQUEST and pathlib.Path(REQUEST).exists() else {}
+
+
+def cfg(key, fallback=""):
+    value = CFG.get(key)
+    if value in (None, ""):
+        value = os.environ.get(key.upper(), fallback)
+    return value
+
+
+MODEL = str(cfg("model", "stablediffusionapi/anything-v5"))
+LORA = str(cfg("lora", "")).strip()
+PROMPT = str(cfg("prompt"))
+NEGATIVE = str(cfg("negative", ""))
+STEPS = int(cfg("steps", 24))
+GUIDANCE = float(cfg("guidance", 6.5))
+WIDTH = int(cfg("width", 640))
+HEIGHT = int(cfg("height", 960))
+SEED = int(cfg("seed", 0))
+COUNT = int(cfg("count", 1))
 OUTDIR = pathlib.Path(os.environ.get("OUTDIR", "out"))
 
 
 def load_pipe():
-    kwargs = dict(torch_dtype=torch.float32, use_safetensors=True)
+    kwargs = dict(torch_dtype=torch.float32)
     try:
         pipe = AutoPipelineForText2Image.from_pretrained(
             MODEL, safety_checker=None, requires_safety_checker=False, **kwargs
         )
-    except (TypeError, ValueError) as exc:  # SDXL has no safety_checker argument
-        print(f"[paint] no-safety-checker path unavailable ({exc}); plain load")
+    except (TypeError, ValueError) as exc:  # SDXL and friends take no safety_checker argument
+        print(f"[paint] plain load ({exc})")
         pipe = AutoPipelineForText2Image.from_pretrained(MODEL, **kwargs)
     pipe.set_progress_bar_config(disable=False)
     pipe.enable_attention_slicing()
-    if hasattr(pipe, "enable_vae_slicing"):
-        pipe.enable_vae_slicing()
-    if hasattr(pipe, "enable_vae_tiling"):
-        pipe.enable_vae_tiling()
+    for method in ("enable_vae_slicing", "enable_vae_tiling"):
+        if hasattr(pipe, method):
+            getattr(pipe, method)()
+    target = getattr(pipe, "unet", None) or getattr(pipe, "transformer", None)
+    if target is not None:
+        target.eval()
     if LORA:
         pipe.load_lora_weights(LORA)
         pipe.fuse_lora()
@@ -53,6 +69,7 @@ def main():
     OUTDIR.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
     print(f"[paint] {MODEL} {WIDTH}x{HEIGHT} steps={STEPS} cfg={GUIDANCE} count={COUNT}")
+    print(f"[paint] prompt: {PROMPT}")
     pipe = load_pipe()
     print(f"[paint] loaded in {time.time() - t0:.1f}s")
 

@@ -4,11 +4,12 @@
  *
  *   node tools/gen/paint.mjs --prompt "…" [--model …] [--steps 24] [--count 2] [--out name]
  *
- * Dispatches .github/workflows/paint.yml on the current branch, waits for the run, and pulls the
- * artifact into public/art/hot/_raw/<out>/. No dependencies: git + gh + node only.
+ * Mechanism: writes a request json into paint/queue/ and pushes it. The Paint workflow fires on
+ * that path (works on any branch — workflow_dispatch needs the file on the default branch, this
+ * does not), renders on the runner, and uploads an artifact we pull back with `gh run download`.
  */
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, readdirSync, existsSync } from 'node:fs';
+import { mkdirSync, readdirSync, existsSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DEFAULTS = {
@@ -24,8 +25,11 @@ const DEFAULTS = {
   count: '1',
 };
 
+const gh = (args) => execFileSync('gh', args, { encoding: 'utf8' });
+const git = (args) => execFileSync('git', args, { encoding: 'utf8' }).trim();
+
 function parse(argv) {
-  const out = { ...DEFAULTS };
+  const out = {};
   for (let i = 0; i < argv.length; i += 1) {
     const a = argv[i];
     if (!a.startsWith('--')) continue;
@@ -42,77 +46,62 @@ function parse(argv) {
   return out;
 }
 
-const gh = (args, opts = {}) => execFileSync('gh', args, { encoding: 'utf8', ...opts });
-
 const args = parse(process.argv.slice(2));
 if (!args.prompt) {
-  console.error('usage: node tools/gen/paint.mjs --prompt "…" [--model …] [--steps 24] [--count 2]');
+  console.error('usage: node tools/gen/paint.mjs --prompt "…" [--model …] [--count 2] [--out name]');
   process.exit(2);
 }
 
-const branch = args.branch || gh(['branch', '--show-current']).trim();
-const outName = args.out || `paint_${Date.now().toString(36)}`;
-const dest = args.dest || join('public', 'art', 'hot', '_raw', outName);
+const stamp = Date.now();
+const outName = args.out || `paint_${stamp.toString(36)}`;
+const request = { ...DEFAULTS, ...args, out: outName, requested_at: new Date(stamp).toISOString() };
+for (const k of ['branch', 'wait', 'dest', 'out']) delete request[k];
+request.out = outName;
 
-const inputs = { ...DEFAULTS, ...args, out: outName };
-delete inputs.branch;
-delete inputs.out;
-delete inputs.wait;
-delete inputs.dest;
+const branch = args.branch || git(['branch', '--show-current']);
+const queuePath = join('paint', 'queue', `${stamp}.json`);
+mkdirSync(join('paint', 'queue'), { recursive: true });
+writeFileSync(queuePath, `${JSON.stringify(request, null, 2)}\n`);
 
-const fields = [];
-for (const [k, v] of Object.entries(inputs)) {
-  if (v === undefined || v === null) continue;
-  fields.push('-f', `${k}=${v}`);
-}
+console.log(`[paint] request → ${queuePath} (artifact ${outName})`);
+git(['add', queuePath]);
+git(['commit', '-q', '-m', `paint: request ${outName}`]);
+git(['push', '-q', 'origin', branch]);
+const head = git(['rev-parse', 'HEAD']);
+console.log(`[paint] pushed ${head.slice(0, 7)} on ${branch}`);
 
-console.log(`[paint] dispatch ${inputs.model} → ${outName} on ${branch}`);
-gh(['workflow', 'run', 'paint.yml', '--ref', branch, ...fields]);
-
-// The dispatch endpoint returns nothing useful, so find the run we just created.
+const repo = gh(['repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner']).trim();
 let runId = null;
 for (let attempt = 0; attempt < 20 && !runId; attempt += 1) {
   const list = JSON.parse(
-    gh([
-      'run',
-      'list',
-      '--workflow',
-      'paint.yml',
-      '--branch',
-      branch,
-      '--limit',
-      '10',
-      '--json',
-      'databaseId,createdAt,status',
-    ])
+    gh(['run', 'list', '--workflow', 'paint.yml', '--limit', '20', '--json', 'databaseId,headSha,status'])
   );
-  const newest = list.sort((a, b) => (a.createdAt < b.createdAt ? 1 : -1))[0];
-  if (newest) runId = newest.databaseId;
-  else Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 3000);
+  const hit = list.find((r) => r.headSha === head);
+  if (hit) runId = hit.databaseId;
+  else Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 4000);
 }
-
 if (!runId) {
-  console.error('[paint] could not locate the dispatched run');
+  console.error('[paint] pushed the request but no run appeared — check Actions is enabled');
   process.exit(1);
 }
-console.log(`[paint] run https://github.com/${gh(['repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner']).trim()}/actions/runs/${runId}`);
+console.log(`[paint] run https://github.com/${repo}/actions/runs/${runId}`);
 
 if (args.wait === false) process.exit(0);
 
-let status = 'in_progress';
+const dest = args.dest || join('public', 'art', 'hot', '_raw', outName);
+let status = 'queued';
 let conclusion = null;
 const started = Date.now();
 while (status !== 'completed') {
   const view = JSON.parse(gh(['run', 'view', String(runId), '--json', 'status,conclusion']));
   status = view.status;
   conclusion = view.conclusion;
-  const mins = ((Date.now() - started) / 60000).toFixed(1);
-  console.log(`[paint] ${status}${conclusion ? ` / ${conclusion}` : ''} (${mins}m)`);
+  console.log(`[paint] ${status}${conclusion ? ` / ${conclusion}` : ''} (${((Date.now() - started) / 60000).toFixed(1)}m)`);
   if (status !== 'completed') Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 20000);
 }
 
 if (conclusion !== 'success') {
-  console.error(`[paint] run finished as ${conclusion}; logs: gh run view ${runId} --log-failed`);
+  console.error(`[paint] ${conclusion} — gh run view ${runId} --log-failed`);
   process.exit(1);
 }
 

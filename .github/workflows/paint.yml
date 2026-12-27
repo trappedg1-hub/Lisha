@@ -1,19 +1,23 @@
 name: Paint
 
+# Trigger A — push a request file. Works on any branch, needs no registration on main.
+# Trigger B — workflow_dispatch, once this file lands on the default branch.
 on:
+  push:
+    paths:
+      - 'paint/queue/**.json'
   workflow_dispatch:
     inputs:
       model:
         description: 'HF repo id of the checkpoint'
         default: 'stablediffusionapi/anything-v5'
       lora:
-        description: 'optional LoRA repo id (LCM-LoRA, style LoRA) — blank for none'
+        description: 'optional LoRA repo id — blank for none'
         default: ''
       prompt:
         description: 'positive prompt'
         required: true
       negative:
-        description: 'negative prompt'
         default: 'lowres, bad anatomy, bad hands, extra digits, worst quality, low quality, jpeg artifacts, watermark, signature, text'
       steps:
         default: '24'
@@ -28,7 +32,6 @@ on:
       count:
         default: '1'
       out:
-        description: 'artifact name'
         default: 'paint'
 
 jobs:
@@ -37,16 +40,22 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
+      - name: Resolve request
+        id: req
+        run: python .github/paint/resolve.py
+
       - name: Cache weights
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: hf-${{ inputs.model }}-${{ inputs.lora }}
+          key: hf-${{ steps.req.outputs.model }}-${{ steps.req.outputs.lora }}
 
       - name: Install
         run: |
@@ -56,22 +65,13 @@ jobs:
 
       - name: Render
         env:
-          MODEL: ${{ inputs.model }}
-          LORA: ${{ inputs.lora }}
-          PROMPT: ${{ inputs.prompt }}
-          NEGATIVE: ${{ inputs.negative }}
-          STEPS: ${{ inputs.steps }}
-          GUIDANCE: ${{ inputs.guidance }}
-          WIDTH: ${{ inputs.width }}
-          HEIGHT: ${{ inputs.height }}
-          SEED: ${{ inputs.seed }}
-          COUNT: ${{ inputs.count }}
+          REQUEST: ${{ steps.req.outputs.request }}
           OUTDIR: out
         run: python .github/paint/generate.py
 
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.out }}
+          name: ${{ steps.req.outputs.out }}
           path: out/**
           if-no-files-found: error
           retention-days: 30
