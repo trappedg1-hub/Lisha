@@ -8,7 +8,9 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "check": "tsc --noEmit && vitest run && vite build"
+    "check:refs": "node tools/check_refs.mjs",
+    "docs:pdf": "node tools/export_docs_pdf.mjs",
+    "check": "tsc --noEmit && vitest run && vite build && node tools/check_refs.mjs"
   },
   "devDependencies": {
     "typescript": "^5.6.3",

@@ -1,5 +1,13 @@
 # Changelog — LIVE BLUSH
 
+## 2026-12-27 — Deploy/PDF/image-path rework against the actual Vite build
+- Added `vercel.json` (Vite, `npm ci`, `npm run build`, `dist`, cleanUrls): `X-Robots-Tag: noindex, nofollow, noarchive` + security headers on all paths, immutable 1y cache on hashed `/assets/*`, `must-revalidate` on `/index.html`. No middleware (see DECISIONS) and no SPA rewrite (no router).
+- Added `tools/check_refs.mjs` (`npm run check:refs`, wired into `npm run check`): fails on broken local image/PDF refs and on runtime refs into repo-only `assets_source/`/`docs/screenshots/`.
+- Added `tools/export_docs_pdf.mjs` (`npm run docs:pdf`): docs → `docs/pdf/LIVE_BLUSH_docs.html/.pdf`, gitignored, never deployed. Verified: valid 212 KB PDF generated.
+- Fixed `.gitignore` trap: blanket `*.js` would swallow a future `middleware.js` — added `!middleware.js`; `docs/pdf/` ignored as generated output.
+- Docs: new `docs/DEPLOY_VERCEL.md` (corrected middleware/PDF/deploy/image sections), README deploy section reworked (Vercel primary, Pages fallback, Deployment Protection note), QA/INDEX updated.
+- Verified: `npm run check` green (tsc + vitest + build + check_refs); checker negative probe (runtime ref into `assets_source/`) correctly fails.
+
 ## 2026-12-22 — Phase 0 (placeholder shell)
 - Repo structure, Vite+TS scaffold, GitHub Pages CI.
 - Age gate (18+), noindex meta, tap-to-earn core loop, coins/hype, localStorage save, RU/EN toggle, fake chat placeholder, tab bar placeholders.
