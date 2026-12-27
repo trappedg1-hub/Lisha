@@ -14,3 +14,10 @@
 - node_modules in history reported (948 objects, .git ≈18 MB); NO history rewrite without owner OK.
 - PR to main opened with 390x844 + 1280x720 screenshots and `npm run check` output.
 - Image pipeline smoke test on a neutral mug: generation + reference-edit; edit quality degradation confirmed and logged (see DECISIONS.md).
+
+## 2026-12-27 — Vercel deploy target
+- `vercel.json`: framework `vite`, `npm ci` install, `npm run build`, output `dist`, `cleanUrls`, no trailing slash.
+- Response headers: `X-Robots-Tag: noindex, nofollow, noarchive` on every path (18+ page, same guard as the `<meta>` robots tag), `nosniff`, `Referrer-Policy: no-referrer`, minimal `Permissions-Policy`, `X-Frame-Options: SAMEORIGIN`.
+- Caching: `/assets/*` immutable 1y (Vite content hashes), `/index.html` must-revalidate so a new build lands immediately.
+- Vercel stays the second target; GitHub Pages workflow untouched. No env vars, no backend, no serverless functions.
+- README: deploy section rewritten (live URL + CLI commands). STATE/ROADMAP/DECISIONS updated.

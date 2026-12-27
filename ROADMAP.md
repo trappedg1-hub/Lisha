@@ -1,6 +1,7 @@
 # Roadmap — LIVE BLUSH
 
 - [x] P0: shell + CI + docs
+- [x] P0.1: Vercel deploy target + headers (`vercel.json`), preview per branch
 - [ ] P0.5 (v1.3): UNVERIFIED — spec file not received, awaiting resend
 - [ ] P1A: 3 heroine candidates → STOP for approval
 - [ ] P1B: 3 styles → STOP
