@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, missing limbs, fused legs, three legs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, logos, censored, mosaic censoring, bar censor, curly hair, wavy hair, armchair, office chair",
+  "steps": "30",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "896",
+  "seed": "14001",
+  "count": "1",
+  "init": "public/art/canon/final_c.webp",
+  "strength": "0.82",
+  "mask_box": "",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, 21 years old, long straight copper-red hair, emerald green eyes, light freckles, pale skin, slim curvy figure, long legs, cream knit cardigan over a white camisole, black leggings, sitting in a cheap black and red faux-leather gaming chair with a tall back, no logo, exactly two legs crossed at the knee, leaning back and laughing with a hand over her mouth, blush, cramped university dorm room, plain plaster wall, narrow single bed with plaid duvet, old white radiator under a night window, thin curtains, laminate floor, woven rug, warm lamp, detailed",
+  "mask-box": "0.27,0.02,0.75,0.87",
+  "requested_at": "2026-12-27T13:20:00.616Z",
+  "out": "f_pose_laugh"
+}
