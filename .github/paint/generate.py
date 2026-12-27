@@ -84,18 +84,22 @@ def main():
         init_path = pathlib.Path(INIT)
         if not init_path.exists():
             raise SystemExit(f"[paint] init image not found: {init_path}")
-        init_image = Image.open(init_path).convert("RGB").resize((WIDTH, HEIGHT))
+        orig_image = Image.open(init_path).convert("RGB").resize((WIDTH, HEIGHT))
+        init_image = orig_image
         print(f"[paint] img2img from {init_path} @ strength {STRENGTH}")
         if MASK_BOX:
-            from PIL import ImageDraw
+            from PIL import ImageDraw, ImageFilter
 
             x0, y0, x1, y1 = [float(v) for v in MASK_BOX.split(",")]
             mask_image = Image.new("L", (WIDTH, HEIGHT), 0)
-            ImageDraw.Draw(mask_image).rectangle(
-                [int(x0 * WIDTH), int(y0 * HEIGHT), int(x1 * WIDTH), int(y1 * HEIGHT)], fill=255
+            ImageDraw.Draw(mask_image).rounded_rectangle(
+                [int(x0 * WIDTH), int(y0 * HEIGHT), int(x1 * WIDTH), int(y1 * HEIGHT)],
+                radius=int(0.02 * WIDTH),
+                fill=255,
             )
-            init_image = (init_image, mask_image)
-            print(f"[paint] inpaint box {MASK_BOX} — everything outside the box stays pixel-identical")
+            mask_soft = mask_image.filter(ImageFilter.GaussianBlur(8))
+            init_image = (orig_image, mask_soft)
+            print(f"[paint] inpaint box {MASK_BOX} — outside the box the original is pasted back verbatim")
 
     base = SEED if SEED else random.randint(1, 2**31 - 1)
     manifest = {
@@ -133,6 +137,9 @@ def main():
         else:
             call.update(width=WIDTH, height=HEIGHT)
         image = pipe(**call).images[0]
+        if MASK_BOX:
+            # hard guarantee against room drift: the plate wins everywhere the mask is 0
+            image = Image.composite(image.convert("RGB"), orig_image, mask_soft)
         name = f"frame_{i:02d}_seed{seed}.png"
         image.save(OUTDIR / name)
         took = time.time() - t1
