@@ -1,0 +1,135 @@
+{
+  "character": {
+    "name": "Nyxie",
+    "real": "Yumi Kalen",
+    "age": 23,
+    "note": "fictional adult, consensual, runs every scene"
+  },
+  "generated": "2026-12-27",
+  "sets": {
+    "pinups": [
+      {
+        "file": "public/art/nyxie_back.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 158688
+      },
+      {
+        "file": "public/art/nyxie_bath.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 122538
+      },
+      {
+        "file": "public/art/nyxie_s1.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 149572
+      },
+      {
+        "file": "public/art/nyxie_s2.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 173100
+      },
+      {
+        "file": "public/art/nyxie_s3.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 169870
+      },
+      {
+        "file": "public/art/nyxie_s4.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 122506
+      },
+      {
+        "file": "public/art/nyxie_s5.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 137304
+      },
+      {
+        "file": "public/art/nyxie_shirt.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 158126
+      }
+    ],
+    "nudes": [
+      {
+        "svg": "public/art/nude/10_crop_hips.svg",
+        "png": "public/art/nude/10_crop_hips.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 27549
+      },
+      {
+        "svg": "public/art/nude/1_standing.svg",
+        "png": "public/art/nude/1_standing.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 27537
+      },
+      {
+        "svg": "public/art/nude/2_arms_up.svg",
+        "png": "public/art/nude/2_arms_up.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 27537
+      },
+      {
+        "svg": "public/art/nude/3_kneeling.svg",
+        "png": "public/art/nude/3_kneeling.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 27569
+      },
+      {
+        "svg": "public/art/nude/4_seated_open.svg",
+        "png": "public/art/nude/4_seated_open.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 27576
+      },
+      {
+        "svg": "public/art/nude/5_rear_kneeling.svg",
+        "png": "public/art/nude/5_rear_kneeling.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 22948
+      },
+      {
+        "svg": "public/art/nude/6_rear.svg",
+        "png": "public/art/nude/6_rear.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 22906
+      },
+      {
+        "svg": "public/art/nude/7_kneeling_close.svg",
+        "png": "public/art/nude/7_kneeling_close.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 27562
+      },
+      {
+        "svg": "public/art/nude/8_oiled.svg",
+        "png": "public/art/nude/8_oiled.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 28716
+      },
+      {
+        "svg": "public/art/nude/9_crop_torso.svg",
+        "png": "public/art/nude/9_crop_torso.png",
+        "kind": "vector",
+        "format": "svg",
+        "bytes": 28728
+      }
+    ]
+  },
+  "source": "tools/nudegen/fig.py",
+  "renderer": "tools/svg2png.mjs"
+}

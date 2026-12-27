@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>NYXIE — asset shelf</title>
+    <style>
+      :root { --pink:#ff5da2; --violet:#8b5cf6; --cyan:#22d3ee; }
+      * { box-sizing: border-box; }
+      body { margin:0; background:#08060d; color:#efe9f7; font-family: ui-sans-serif, system-ui, sans-serif; }
+      header { padding:28px 20px 10px; max-width:1200px; margin:0 auto; }
+      h1 { margin:0 0 6px; font-size:26px; letter-spacing:.14em; }
+      h1 span { color:var(--pink); }
+      header p { margin:0; opacity:.65; font-size:14px; max-width:70ch; line-height:1.55; }
+      nav { display:flex; gap:8px; padding:16px 20px; max-width:1200px; margin:0 auto; flex-wrap:wrap; }
+      nav button { background:rgba(255,255,255,.07); color:inherit; border:1px solid rgba(255,255,255,.12);
+        border-radius:999px; padding:8px 16px; font-size:13px; letter-spacing:.08em; cursor:pointer; }
+      nav button.on { background:linear-gradient(135deg,var(--pink),var(--violet)); border-color:transparent; }
+      .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px;
+        padding:6px 20px 60px; max-width:1200px; margin:0 auto; }
+      figure { margin:0; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08);
+        border-radius:14px; overflow:hidden; }
+      figure img { width:100%; display:block; aspect-ratio:2/3; object-fit:cover; background:#0c0912; cursor:zoom-in; }
+      figcaption { padding:10px 12px 12px; font-size:12.5px; line-height:1.45; }
+      figcaption b { display:block; font-size:13px; letter-spacing:.04em; }
+      figcaption span { opacity:.6; }
+      .tag { display:inline-block; margin-top:6px; font-size:11px; letter-spacing:.1em; padding:2px 8px;
+        border-radius:999px; border:1px solid rgba(255,255,255,.16); opacity:.7; }
+      .lightbox { position:fixed; inset:0; background:#000d; display:none; place-items:center; padding:24px; z-index:9; }
+      .lightbox.on { display:grid; }
+      .lightbox img { max-width:min(92vw,720px); max-height:88vh; border-radius:10px; }
+      .hint { padding:0 20px 24px; max-width:1200px; margin:0 auto; font-size:12px; opacity:.45; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>NYXIE <span>::</span> ASSET SHELF</h1>
+      <p>18+. Fictional adult, 23. Two sets: painted pin-ups (image tool, stops at lingerie) and the vector nude
+      build (hand-authored, no filter). SVG masters and PNG renders live in <code>public/art/nude/</code>.</p>
+    </header>
+    <nav>
+      <button data-filter="all" class="on">ALL</button>
+      <button data-filter="pinup">PIN-UPS</button>
+      <button data-filter="nude">NUDES</button>
+    </nav>
+    <div class="grid" id="grid"></div>
+    <p class="hint">Click any frame to open full size. Nude SVG masters: <code>tools/nudegen/fig.py</code> regenerates every pose.</p>
+    <div class="lightbox" id="lightbox"><img alt="" /></div>
+    <script>
+      const PINS = [
+        ['nyxie_s1.webp', 'Hoodie & Headset', 'first night, one shoulder already gone', 'stage 1'],
+        ['nyxie_s2.webp', 'Crop & Shorts', 'the lean is the product', 'stage 2'],
+        ['nyxie_s3.webp', 'Black Lace', 'thin as a held breath', 'stage 3'],
+        ['nyxie_shirt.webp', 'Post-Shower Shirt', 'one button, bare legs', 'heat 40'],
+        ['nyxie_back.webp', 'Backless Satin', 'shot from behind, looking back', 'heat 55'],
+        ['nyxie_bath.webp', 'Bath, Candles, Cam', 'foam to the collarbones', 'heat 70'],
+        ['nyxie_s4.webp', 'Sheets, 3 A.M.', 'hand out toward the lens', 'stage 4'],
+        ['nyxie_s5.webp', 'Afterglow Robe', 'cam still on', 'stage 5'],
+      ];
+      const NUDES = [
+        ['1_standing.svg', 'Standing', 'full front, weight on the back leg', 'nude 01'],
+        ['2_arms_up.svg', 'Arms Up', 'wrist above the head, chest open', 'nude 02'],
+        ['3_kneeling.svg', 'Kneeling', 'upright, knees together', 'nude 03'],
+        ['4_seated_open.svg', 'Seated, Open', 'knees wide, hands to the sheets', 'nude 04'],
+        ['6_rear.svg', 'Rear, Standing', 'back to the camera, hips squared', 'nude 05'],
+        ['5_rear_kneeling.svg', 'Rear, Kneeling', 'arch, glutes, spine curve', 'nude 06'],
+        ['8_oiled.svg', 'Oiled', 'sheen across chest, ribs, hips', 'nude 07'],
+        ['9_crop_torso.svg', 'Crop — Torso', 'breasts and mound, close', 'nude 08'],
+        ['10_crop_hips.svg', 'Crop — Hips', 'pelvis, thighs, shadow', 'nude 09'],
+        ['7_kneeling_close.svg', 'Close — Kneeling', 'face to hips, one frame', 'nude 10'],
+      ];
+      const grid = document.getElementById('grid');
+      const lb = document.getElementById('lightbox');
+      const lbImg = lb.querySelector('img');
+      function add(src, title, desc, tag, kind) {
+        const fig = document.createElement('figure');
+        fig.dataset.kind = kind;
+        fig.innerHTML = `<img loading="lazy" src="${kind === 'nude' ? 'nude/' + src : src}" alt="${title}">
+          <figcaption><b>${title}</b><span>${desc}</span><em class="tag">${tag}</em></figcaption>`;
+        fig.querySelector('img').addEventListener('click', () => {
+          lbImg.src = fig.querySelector('img').src;
+          lb.classList.add('on');
+        });
+        grid.append(fig);
+      }
+      PINS.forEach((p) => add(p[0], p[1], p[2], p[3], 'pinup'));
+      NUDES.forEach((p) => add(p[0], p[1], p[2], p[3], 'nude'));
+      lb.addEventListener('click', () => lb.classList.remove('on'));
+      document.querySelectorAll('nav button').forEach((b) => {
+        b.addEventListener('click', () => {
+          document.querySelectorAll('nav button').forEach((x) => x.classList.remove('on'));
+          b.classList.add('on');
+          const f = b.dataset.filter;
+          document.querySelectorAll('figure').forEach((fig) => {
+            fig.style.display = f === 'all' || fig.dataset.kind === f ? '' : 'none';
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
