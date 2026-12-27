@@ -1,0 +1,14 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor",
+  "steps": "24",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "960",
+  "seed": "1337",
+  "count": "1",
+  "prompt": "masterpiece, best quality, absurdres, 1girl, solo, long silver hair, violet eyes, cat ear headphones, sitting on the edge of a bed, topless, medium breasts, nipples, blush, looking at viewer, neon pink bedroom, cyan rim light, detailed skin, cowboy shot",
+  "requested_at": "2026-12-27T12:03:23.150Z",
+  "out": "nyxie_hot_p1"
+}
