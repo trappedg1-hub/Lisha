@@ -1,0 +1,77 @@
+name: Paint
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: 'HF repo id of the checkpoint'
+        default: 'stablediffusionapi/anything-v5'
+      lora:
+        description: 'optional LoRA repo id (LCM-LoRA, style LoRA) — blank for none'
+        default: ''
+      prompt:
+        description: 'positive prompt'
+        required: true
+      negative:
+        description: 'negative prompt'
+        default: 'lowres, bad anatomy, bad hands, extra digits, worst quality, low quality, jpeg artifacts, watermark, signature, text'
+      steps:
+        default: '24'
+      guidance:
+        default: '6.5'
+      width:
+        default: '640'
+      height:
+        default: '960'
+      seed:
+        default: '0'
+      count:
+        default: '1'
+      out:
+        description: 'artifact name'
+        default: 'paint'
+
+jobs:
+  paint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cache weights
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-${{ inputs.model }}-${{ inputs.lora }}
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --no-cache-dir diffusers transformers accelerate safetensors pillow
+
+      - name: Render
+        env:
+          MODEL: ${{ inputs.model }}
+          LORA: ${{ inputs.lora }}
+          PROMPT: ${{ inputs.prompt }}
+          NEGATIVE: ${{ inputs.negative }}
+          STEPS: ${{ inputs.steps }}
+          GUIDANCE: ${{ inputs.guidance }}
+          WIDTH: ${{ inputs.width }}
+          HEIGHT: ${{ inputs.height }}
+          SEED: ${{ inputs.seed }}
+          COUNT: ${{ inputs.count }}
+          OUTDIR: out
+        run: python .github/paint/generate.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.out }}
+          path: out/**
+          if-no-files-found: error
+          retention-days: 30
