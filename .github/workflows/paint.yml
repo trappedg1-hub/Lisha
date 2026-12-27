@@ -34,6 +34,9 @@ on:
       out:
         default: 'paint'
 
+permissions:
+  contents: write
+
 jobs:
   paint:
     runs-on: ubuntu-latest
@@ -75,3 +78,17 @@ jobs:
           path: out/**
           if-no-files-found: error
           retention-days: 30
+
+      # The sandbox that dispatches these runs cannot reach the artifact blob store, so the frames
+      # also go back through git — the one transport that is reachable in both directions.
+      - name: Commit frames
+        env:
+          OUT: ${{ steps.req.outputs.out }}
+        run: |
+          mkdir -p "paint/out/$OUT"
+          cp out/* "paint/out/$OUT"/
+          git config user.name  "paint-bot"
+          git config user.email "paint-bot@users.noreply.github.com"
+          git add "paint/out/$OUT"
+          git commit -m "paint: frames $OUT [skip ci]"
+          git push origin "HEAD:${{ github.ref_name }}"

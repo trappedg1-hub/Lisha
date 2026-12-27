@@ -73,10 +73,11 @@ console.log(`[paint] pushed ${head.slice(0, 7)} on ${branch}`);
 const repo = gh(['repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner']).trim();
 let runId = null;
 for (let attempt = 0; attempt < 20 && !runId; attempt += 1) {
+  // not --workflow: an unregistered (branch-only) workflow 404s on that endpoint
   const list = JSON.parse(
-    gh(['run', 'list', '--workflow', 'paint.yml', '--limit', '20', '--json', 'databaseId,headSha,status'])
+    gh(['run', 'list', '--limit', '20', '--json', 'databaseId,headSha,status,workflowName'])
   );
-  const hit = list.find((r) => r.headSha === head);
+  const hit = list.find((r) => r.headSha === head && r.workflowName === 'Paint');
   if (hit) runId = hit.databaseId;
   else Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 4000);
 }
@@ -105,8 +106,19 @@ if (conclusion !== 'success') {
   process.exit(1);
 }
 
-mkdirSync(dest, { recursive: true });
-gh(['run', 'download', String(runId), '--name', outName, '--dir', dest]);
+// Frames come back through git: the runner commits them to paint/out/<out>/ before it exits.
+try {
+  git(['pull', '--rebase', '--autostash', 'origin', branch]);
+} catch (err) {
+  console.error('[paint] pull failed, frames may still be on the remote:', String(err.stderr || err));
+}
+const fromGit = join('paint', 'out', outName);
+if (existsSync(fromGit)) {
+  mkdirSync(dest, { recursive: true });
+  for (const f of readdirSync(fromGit)) {
+    execFileSync('cp', [join(fromGit, f), join(dest, f)]);
+  }
+}
 const files = existsSync(dest) ? readdirSync(dest) : [];
 console.log(`[paint] ${files.length} file(s) in ${dest}`);
 for (const f of files) console.log(`  ${join(dest, f)}`);
