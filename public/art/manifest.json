@@ -3,7 +3,8 @@
     "name": "Nyxie",
     "real": "Yumi Kalen",
     "age": 21,
-    "role": "ordinary first-year student in Minsk, own room in a dorm, beginner streamer",
+    "look": "long straight copper-red hair, emerald green eyes, freckles, pale skin, slim curvy figure, long legs",
+    "role": "ordinary student, beginner streamer, own room in a dorm, CIS",
     "note": "fictional adult (21), consensual, runs every scene"
   },
   "generated": "2026-12-27",
@@ -218,19 +219,22 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "master": "public/art/canon/frame_08.webp",
-    "lean": "public/art/canon/frame_07.webp",
-    "alt": "public/art/canon/frame_09.webp",
-    "camera": "webcam low and slightly left of the character, near desk level — not above her",
+    "master": "public/art/canon/red_01.webp",
+    "alt": [
+      "public/art/canon/red_02.webp",
+      "public/art/canon/red_03.webp"
+    ],
+    "camera": "webcam low, slightly left, near desk level",
     "rules": [
       "viewer POV through the stream, monitor never in frame",
-      "ONE level desk across the bottom; keyboard left, mouse right, same plane, clear of her",
-      "she is centred head to feet in a plain desk chair",
-      "silver-lavender hair, violet eyes, anime cel-shaded rendering",
+      "one level desk; keyboard left, mouse right, same plane, clear of her",
+      "centred, head to feet, plain desk chair",
+      "long STRAIGHT copper-red hair, green eyes — no curls, no waves",
+      "anime cel-shaded rendering",
       "ordinary student clothes, no gamer kit",
       "no text or lettering anywhere",
-      "one fixed room — only the pose changes"
+      "one fixed room, only the pose changes"
     ],
-    "inpaint": "--init public/art/canon/frame_08.webp --mask-box 0.16,0.02,0.86,0.79"
+    "inpaint": "--init public/art/canon/red_01.webp --mask-box 0.18,0.02,0.84,0.85"
   }
 }
