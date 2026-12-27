@@ -3,8 +3,84 @@
     1920,
     1080
   ],
-  "count": 9,
+  "count": 8,
   "items": [
+    {
+      "id": "h02",
+      "source": "research/bases/h02_ROOM_ANCHOR.png",
+      "frame": "assets/frames/h02.png",
+      "source_size": [
+        2720,
+        1536
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": "beat_01",
+      "shot": "wide, knees up on the seat",
+      "line": "Опять ты последний. Я уже думала, ты не придёшь.",
+      "style_ref": false
+    },
+    {
+      "id": "h03",
+      "source": "research/bases/h03_ROOM_POSE_B.png",
+      "frame": "assets/frames/h03.png",
+      "source_size": [
+        2752,
+        1536
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": "beat_02",
+      "shot": "leaning, chin on hand",
+      "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания.",
+      "style_ref": false
+    },
+    {
+      "id": "g01",
+      "source": "research/bases/g01_ROOM_WIDE.png",
+      "frame": "assets/frames/g01.png",
+      "source_size": [
+        2848,
+        1600
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": "beat_03",
+      "shot": "reclined, legs over the armrest",
+      "line": "Вот так и сиди. Мне так удобно, тебе - полезно.",
+      "style_ref": false
+    },
+    {
+      "id": "f01",
+      "source": "research/bases/f01_CANON_CHARACTER.png",
+      "frame": "assets/frames/f01.png",
+      "source_size": [
+        2048,
+        1152
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
     {
       "id": "d02",
       "source": "research/bases/d02_SOFA_SPREAD_LEGS.png",
@@ -19,9 +95,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_01",
-      "shot": "wide, sofa by the window",
-      "line": "Ты остался? Хорошо. Я тоже не собиралась выключать камеру.",
+      "beat": null,
+      "shot": "",
+      "line": "",
       "style_ref": false
     },
     {
@@ -38,66 +114,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_02",
-      "shot": "back view over shoulder",
-      "line": "Не подходи. Сиди там, где сидишь, и смотри.",
-      "style_ref": false
-    },
-    {
-      "id": "d01",
-      "source": "research/bases/d01_ON_ALL_FOURS_SEAT.png",
-      "frame": "assets/frames/d01.png",
-      "source_size": [
-        1376,
-        768
-      ],
-      "frame_size": [
-        1920,
-        1080
-      ],
-      "is_16_9": true,
-      "padded": false,
-      "beat": "beat_03",
-      "shot": "chair, arched back",
-      "line": "Микрофон слева — слышишь, как дышу?",
-      "style_ref": false
-    },
-    {
-      "id": "c04",
-      "source": "research/bases/c04_LEAN_FORWARD_STRAPS_DOWN.png",
-      "frame": "assets/frames/c04.png",
-      "source_size": [
-        2720,
-        1530
-      ],
-      "frame_size": [
-        1920,
-        1080
-      ],
-      "is_16_9": true,
-      "padded": false,
-      "beat": "beat_04",
-      "shot": "desk edge, straps down",
-      "line": "Стрим можно выключить. Камеру — нет.",
-      "style_ref": false
-    },
-    {
-      "id": "c03",
-      "source": "research/bases/c03_WEBCAM_CLOSEUP_CHEST.png",
-      "frame": "assets/frames/c03.png",
-      "source_size": [
-        2730,
-        1536
-      ],
-      "frame_size": [
-        1920,
-        1080
-      ],
-      "is_16_9": true,
-      "padded": false,
-      "beat": "beat_05",
-      "shot": "close on the lens",
-      "line": "Ближе не получится. Я и так уже слишком близко.",
+      "beat": null,
+      "shot": "",
+      "line": "",
       "style_ref": false
     },
     {
@@ -107,44 +126,6 @@
       "source_size": [
         2752,
         1536
-      ],
-      "frame_size": [
-        1920,
-        1080
-      ],
-      "is_16_9": true,
-      "padded": false,
-      "beat": "beat_06",
-      "shot": "kneeling sideways",
-      "line": "Один кадр. Один, и я закрываю эфир.",
-      "style_ref": false
-    },
-    {
-      "id": "b04",
-      "source": "research/bases/b04_CAMISOLE_TRICK_WIN.png",
-      "frame": "assets/frames/b04.png",
-      "source_size": [
-        1365,
-        768
-      ],
-      "frame_size": [
-        1920,
-        1080
-      ],
-      "is_16_9": true,
-      "padded": false,
-      "beat": null,
-      "shot": "",
-      "line": "",
-      "style_ref": false
-    },
-    {
-      "id": "b02",
-      "source": "research/bases/b02_REF_SHEER_STRAPPY.png",
-      "frame": "assets/frames/b02.png",
-      "source_size": [
-        2720,
-        1530
       ],
       "frame_size": [
         1920,
