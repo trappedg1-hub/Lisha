@@ -1,0 +1,14 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views",
+  "steps": "24",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "960",
+  "seed": "2002",
+  "count": "1",
+  "prompt": "masterpiece, best quality, absurdres, 1girl, solo, long silver hair, violet eyes, cat ear headphones, kneeling on a bed, nude, medium breasts, nipples, hands on thighs, blush, looking at viewer, neon pink bedroom, cyan rim light, detailed skin, anime CG",
+  "requested_at": "2026-12-27T12:19:58.892Z",
+  "out": "nyxie_kneel"
+}
