@@ -29,3 +29,10 @@ camera geometry and the chat pressure. Beat 10 = bare hips + thighs + stockings,
   exposed, the strap or the hem of the mini top must be readable - otherwise the frame reads as
   naked under the hoodie and the outfit ladder loses its first rung.
 - Beat 4 = the hoodie comes off, so the **mini top becomes the outer layer**: crop top + grey shorts.
+
+## CORRECTION (dj, final) - overrides the mini-top note above
+- **The hoodie is the only garment - nothing under it.** No mini top, no straps, no visible shorts.
+- **The hoodie is never taken off.** Beats 4-6 escalate inside it: shoulder out, sleeves over the
+  hands, hem riding high, knees and bare thighs out of it, leaning toward the webcam.
+- The black tulle (beats 8-10) is a cut to a later moment, not a reveal under the hoodie.
+- Still canon: bare feet, no socks.
