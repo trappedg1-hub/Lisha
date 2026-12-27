@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/abyssorangemix3-aom3",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, curly hair, wavy hair, photorealistic, 3d, blurry, smear, noise",
+  "steps": "26",
+  "guidance": "6.5",
+  "width": "704",
+  "height": "960",
+  "seed": "19001",
+  "count": "1",
+  "init": "public/art/canon/final_b.webp",
+  "strength": "0.95",
+  "mask_box": "0.33,0.19,0.69,0.52",
+  "feather": "40",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, clean flat colours, sharp lineart, 1girl, solo, bare shoulders, topless, medium breasts, nipples, bare chest, pale skin, blush",
+  "requested_at": "2026-12-27T16:49:59.444Z",
+  "out": "bake_aom3"
+}
