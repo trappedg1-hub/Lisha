@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, curly hair, wavy hair, photorealistic, 3d, blurry, smear, noise, second girl, extra face, duplicate",
+  "steps": "28",
+  "guidance": "7",
+  "width": "704",
+  "height": "960",
+  "seed": "20001",
+  "count": "1",
+  "init": "public/art/canon/final_b.webp",
+  "strength": "0.9",
+  "mask_box": "0.31,0.17,0.71,0.55",
+  "feather": "55",
+  "prompt": "close-up of a young woman's bare chest and breasts, nipples, bare shoulders, pale skin, upper body crop, no face, no head, clean cel shaded anime illustration, soft rim light, blush on skin",
+  "requested_at": "2026-12-27T16:50:32.580Z",
+  "out": "r_nude_chest"
+}
