@@ -15,7 +15,7 @@ import random
 import time
 
 import torch
-from diffusers import AutoPipelineForText2Image
+from diffusers import AutoPipelineForImage2Image, AutoPipelineForText2Image
 
 REQUEST = os.environ.get("REQUEST", "")
 CFG = json.loads(pathlib.Path(REQUEST).read_text()) if REQUEST and pathlib.Path(REQUEST).exists() else {}
@@ -38,18 +38,21 @@ WIDTH = int(cfg("width", 640))
 HEIGHT = int(cfg("height", 960))
 SEED = int(cfg("seed", 0))
 COUNT = int(cfg("count", 1))
+INIT = str(cfg("init", "")).strip()
+STRENGTH = float(cfg("strength", 0.55))
 OUTDIR = pathlib.Path(os.environ.get("OUTDIR", "out"))
 
 
 def load_pipe():
+    factory = AutoPipelineForImage2Image if INIT else AutoPipelineForText2Image
     kwargs = dict(torch_dtype=torch.float32)
     try:
-        pipe = AutoPipelineForText2Image.from_pretrained(
+        pipe = factory.from_pretrained(
             MODEL, safety_checker=None, requires_safety_checker=False, **kwargs
         )
     except (TypeError, ValueError) as exc:  # SDXL and friends take no safety_checker argument
         print(f"[paint] plain load ({exc})")
-        pipe = AutoPipelineForText2Image.from_pretrained(MODEL, **kwargs)
+        pipe = factory.from_pretrained(MODEL, **kwargs)
     pipe.set_progress_bar_config(disable=False)
     pipe.enable_attention_slicing()
     for method in ("enable_vae_slicing", "enable_vae_tiling"):
@@ -73,6 +76,16 @@ def main():
     pipe = load_pipe()
     print(f"[paint] loaded in {time.time() - t0:.1f}s")
 
+    init_image = None
+    if INIT:
+        from PIL import Image
+
+        init_path = pathlib.Path(INIT)
+        if not init_path.exists():
+            raise SystemExit(f"[paint] init image not found: {init_path}")
+        init_image = Image.open(init_path).convert("RGB").resize((WIDTH, HEIGHT))
+        print(f"[paint] img2img from {init_path} @ strength {STRENGTH}")
+
     base = SEED if SEED else random.randint(1, 2**31 - 1)
     manifest = {
         "model": MODEL,
@@ -83,6 +96,8 @@ def main():
         "guidance": GUIDANCE,
         "width": WIDTH,
         "height": HEIGHT,
+        "init": INIT or None,
+        "strength": STRENGTH if INIT else None,
         "base_seed": base,
         "frames": [],
     }
@@ -91,15 +106,18 @@ def main():
         seed = base + i
         gen = torch.Generator(device="cpu").manual_seed(seed)
         t1 = time.time()
-        image = pipe(
+        call = dict(
             prompt=PROMPT,
             negative_prompt=NEGATIVE or None,
             num_inference_steps=STEPS,
             guidance_scale=GUIDANCE,
-            width=WIDTH,
-            height=HEIGHT,
             generator=gen,
-        ).images[0]
+        )
+        if init_image is not None:
+            call.update(image=init_image, strength=STRENGTH)
+        else:
+            call.update(width=WIDTH, height=HEIGHT)
+        image = pipe(**call).images[0]
         name = f"frame_{i:02d}_seed{seed}.png"
         image.save(OUTDIR / name)
         took = time.time() - t1
