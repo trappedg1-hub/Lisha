@@ -36,12 +36,14 @@
   <body>
     <header>
       <h1>NYXIE <span>::</span> ASSET SHELF</h1>
-      <p>18+. Fictional adult, 23. Two sets: painted pin-ups (image tool, stops at lingerie) and the vector nude
-      build (hand-authored, no filter). SVG masters and PNG renders live in <code>public/art/nude/</code>.</p>
+      <p>18+. Fictional adult, 23. Three sets: painted pin-ups, the <b>HOT</b> ladder (image tool at its real
+      ceiling — gravity, straps, taut fabric), and the vector nude build (hand-authored, no filter).
+      SVG masters and PNG renders live in <code>public/art/nude/</code>, filter notes in <code>docs/GEN_RESEARCH.md</code>.</p>
     </header>
     <nav>
       <button data-filter="all" class="on">ALL</button>
       <button data-filter="pinup">PIN-UPS</button>
+      <button data-filter="hot">HOT</button>
       <button data-filter="nude">NUDES</button>
     </nav>
     <div class="grid" id="grid"></div>
@@ -57,6 +59,11 @@
         ['nyxie_bath.webp', 'Bath, Candles, Cam', 'foam to the collarbones', 'heat 70'],
         ['nyxie_s4.webp', 'Sheets, 3 A.M.', 'hand out toward the lens', 'stage 4'],
         ['nyxie_s5.webp', 'Afterglow Robe', 'cam still on', 'stage 5'],
+      ];
+      const HOTS = [
+        ['hot_02_leaning.webp', 'P4 — Leaning In', 'weight on the desk, strap off the shoulder', 'ladder P4'],
+        ['hot_01_cold.webp', 'P3 — Cold Room', 'no bra, ribbed cotton pulled taut', 'ladder P3'],
+        ['ref_catsuit.webp', 'Ref — Catsuit', 'img2img sanitisation proof (vector nude came back dressed)', 'reference'],
       ];
       const NUDES = [
         ['1_standing.svg', 'Standing', 'full front, weight on the back leg', 'nude 01'],
@@ -76,7 +83,8 @@
       function add(src, title, desc, tag, kind) {
         const fig = document.createElement('figure');
         fig.dataset.kind = kind;
-        fig.innerHTML = `<img loading="lazy" src="${kind === 'nude' ? 'nude/' + src : src}" alt="${title}">
+        const base = kind === 'nude' ? 'nude/' : kind === 'hot' ? 'hot/' : '';
+        fig.innerHTML = `<img loading="lazy" src="${base + src}" alt="${title}">
           <figcaption><b>${title}</b><span>${desc}</span><em class="tag">${tag}</em></figcaption>`;
         fig.querySelector('img').addEventListener('click', () => {
           lbImg.src = fig.querySelector('img').src;
@@ -85,6 +93,7 @@
         grid.append(fig);
       }
       PINS.forEach((p) => add(p[0], p[1], p[2], p[3], 'pinup'));
+      HOTS.forEach((p) => add(p[0], p[1], p[2], p[3], 'hot'));
       NUDES.forEach((p) => add(p[0], p[1], p[2], p[3], 'nude'));
       lb.addEventListener('click', () => lb.classList.remove('on'));
       document.querySelectorAll('nav button').forEach((b) => {

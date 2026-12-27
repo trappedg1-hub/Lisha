@@ -41,3 +41,16 @@ node tools/svg2png.mjs public/art/nude/1_standing.svg public/art/nude/1_standing
 
 ### Browse
 `public/art/gallery.html` — contact sheet, both shelves, click to open full size.
+
+## Raster hot set (`public/art/hot/`)
+
+| file | ladder | note |
+|---|---|---|
+| `hot_02_leaning.webp` | P4 | leaning into the lens, tank top, no bra, strap off the shoulder |
+| `hot_01_cold.webp` | P3 | ribbed cotton pulled taut, arms crossed, cold studio light |
+| `ref_catsuit.webp` | — | proof frame: img2img of a vector nude returned fully clothed |
+
+The raster tool tops out at **P4** of the ladder. Literal nudity stays vector-only
+(`public/art/nude/`). Full reasoning, swap table and the 20-run evidence log:
+[`GEN_RESEARCH.md`](./GEN_RESEARCH.md). Copy-paste prompts: [`PROMPT_LIBRARY.md`](./PROMPT_LIBRARY.md)
+and [`tools/gen/prompts.json`](../tools/gen/prompts.json).

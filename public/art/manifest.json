@@ -128,8 +128,35 @@
         "format": "svg",
         "bytes": 28728
       }
+    ],
+    "hot": [
+      {
+        "file": "public/art/hot/hot_02_leaning.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 164754,
+        "ladder": "P4",
+        "note": "tank top, no bra, strap slipping, weight on the desk"
+      },
+      {
+        "file": "public/art/hot/hot_01_cold.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 172000,
+        "ladder": "P3",
+        "note": "ribbed tank top, no bra, fabric taut, arms crossed"
+      },
+      {
+        "file": "public/art/hot/ref_catsuit.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 142564,
+        "ladder": "-",
+        "note": "img2img of vector nude returned clothed: proof of silent sanitisation"
+      }
     ]
   },
   "source": "tools/nudegen/fig.py",
-  "renderer": "tools/svg2png.mjs"
+  "renderer": "tools/svg2png.mjs",
+  "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md"
 }
