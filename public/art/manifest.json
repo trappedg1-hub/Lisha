@@ -3,9 +3,8 @@
     "name": "Nyxie",
     "real": "Yumi Kalen",
     "age": 21,
-    "role": "student, novice streamer, streams from her dorm room",
-    "region": "CIS",
-    "note": "fictional adult, consensual, runs every scene"
+    "role": "first-year student in Minsk, own room in a dorm, novice streamer",
+    "note": "fictional adult (21), consensual, runs every scene"
   },
   "generated": "2026-12-27",
   "sets": {
@@ -219,18 +218,19 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "look": "silver-lavender hair, violet eyes, cat-ear headphones, black/pink gaming chair, dorm room with bunk bed, poster wall, fairy lights, radiator; glossy cel-shaded anime CG",
-    "master": "public/art/canon/pov_stream_01.webp",
-    "alt": [
+    "master": "public/art/canon/plate_d.webp",
+    "candidates": [
+      "public/art/canon/plate_c.webp",
+      "public/art/canon/plate_e.webp"
+    ],
+    "earlier": [
+      "public/art/canon/pov_stream_01.webp",
       "public/art/canon/pov_stream_02.webp",
-      "public/art/canon/pov_stream_03.webp"
+      "public/art/canon/pov_stream_03.webp",
+      "public/art/canon/plate_a.webp",
+      "public/art/canon/plate_b.webp"
     ],
-    "legacy": [
-      "public/art/canon/nyxie_canon_pov.webp",
-      "public/art/canon/nyxie_canon_lean.webp",
-      "public/art/canon/nyxie_canon_sheet.webp",
-      "public/art/canon/nyxie_canon_over.webp"
-    ],
-    "usage": "audience POV of the stream. pov_stream_01 is the canon master — pass --init with it so every farm render keeps the chair, room, lighting and style"
+    "rules": "camera sits above the monitor — the monitor is never in frame; only the desk edge and keyboard at the bottom. One fixed room. Rendering is semi-realistic, not doll-like anime.",
+    "usage": "pass --init public/art/canon/plate_d.webp --mask-box 0.18,0.14,0.90,0.95 so the room stays pixel-identical and only the pose changes"
   }
 }
