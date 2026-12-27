@@ -1,0 +1,21 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": null,
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, long silver hair, cat ear headphones, see-through clothes, wet white tee, no bra, nipples visible, sitting in a gaming chair, knees together, blush, dorm room, pink LED strip, detailed skin",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views, chromatic aberration",
+  "steps": 28,
+  "guidance": 6.5,
+  "width": 640,
+  "height": 896,
+  "init": "public/art/canon/plate_a.webp",
+  "mask_box": null,
+  "strength": 0.95,
+  "base_seed": 6104,
+  "frames": [
+    {
+      "file": "frame_00_seed6104.png",
+      "seed": 6104,
+      "seconds": 1349.6
+    }
+  ]
+}
