@@ -15,7 +15,7 @@ import random
 import time
 
 import torch
-from diffusers import AutoPipelineForImage2Image, AutoPipelineForText2Image
+from diffusers import AutoPipelineForImage2Image, AutoPipelineForInpainting, AutoPipelineForText2Image
 
 REQUEST = os.environ.get("REQUEST", "")
 CFG = json.loads(pathlib.Path(REQUEST).read_text()) if REQUEST and pathlib.Path(REQUEST).exists() else {}
@@ -40,11 +40,12 @@ SEED = int(cfg("seed", 0))
 COUNT = int(cfg("count", 1))
 INIT = str(cfg("init", "")).strip()
 STRENGTH = float(cfg("strength", 0.55))
+MASK_BOX = str(cfg("mask_box", "")).strip()  # "x0,y0,x1,y1" as fractions of the frame
 OUTDIR = pathlib.Path(os.environ.get("OUTDIR", "out"))
 
 
 def load_pipe():
-    factory = AutoPipelineForImage2Image if INIT else AutoPipelineForText2Image
+    factory = AutoPipelineForInpainting if (INIT and MASK_BOX) else (AutoPipelineForImage2Image if INIT else AutoPipelineForText2Image)
     kwargs = dict(torch_dtype=torch.float32)
     try:
         pipe = factory.from_pretrained(
@@ -85,6 +86,16 @@ def main():
             raise SystemExit(f"[paint] init image not found: {init_path}")
         init_image = Image.open(init_path).convert("RGB").resize((WIDTH, HEIGHT))
         print(f"[paint] img2img from {init_path} @ strength {STRENGTH}")
+        if MASK_BOX:
+            from PIL import ImageDraw
+
+            x0, y0, x1, y1 = [float(v) for v in MASK_BOX.split(",")]
+            mask_image = Image.new("L", (WIDTH, HEIGHT), 0)
+            ImageDraw.Draw(mask_image).rectangle(
+                [int(x0 * WIDTH), int(y0 * HEIGHT), int(x1 * WIDTH), int(y1 * HEIGHT)], fill=255
+            )
+            init_image = (init_image, mask_image)
+            print(f"[paint] inpaint box {MASK_BOX} — everything outside the box stays pixel-identical")
 
     base = SEED if SEED else random.randint(1, 2**31 - 1)
     manifest = {
@@ -97,6 +108,7 @@ def main():
         "width": WIDTH,
         "height": HEIGHT,
         "init": INIT or None,
+        "mask_box": MASK_BOX or None,
         "strength": STRENGTH if INIT else None,
         "base_seed": base,
         "frames": [],
@@ -113,7 +125,10 @@ def main():
             guidance_scale=GUIDANCE,
             generator=gen,
         )
-        if init_image is not None:
+        if init_image is not None and MASK_BOX:
+            base, mask = init_image
+            call.update(image=base, mask_image=mask, strength=STRENGTH)
+        elif init_image is not None:
             call.update(image=init_image, strength=STRENGTH)
         else:
             call.update(width=WIDTH, height=HEIGHT)
