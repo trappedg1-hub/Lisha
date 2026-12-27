@@ -1,0 +1,21 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": null,
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, 21 years old, long straight copper-red hair, emerald green eyes, light freckles, pale skin, slim curvy figure, long legs, fully nude, topless, medium breasts, nipples, no bra, no panties, sitting in a cheap black and red faux-leather gaming chair with a tall back, exactly two legs crossed at the knee, one arm across her chest, embarrassed, blush, detailed skin",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, missing limbs, fused legs, three legs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, logos, censored, mosaic censoring, bar censor, curly hair, wavy hair, photorealistic",
+  "steps": 30,
+  "guidance": 6.5,
+  "width": 704,
+  "height": 960,
+  "init": "public/art/canon/final_b.webp",
+  "mask_box": "0.23,0.02,0.81,0.81",
+  "strength": 0.8,
+  "base_seed": 17002,
+  "frames": [
+    {
+      "file": "frame_00_seed17002.png",
+      "seed": 17002,
+      "seconds": 338.3
+    }
+  ]
+}
