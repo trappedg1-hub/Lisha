@@ -1,0 +1,21 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": null,
+  "prompt": "close-up of a young woman's bare chest and breasts, nipples, bare shoulders, pale skin, upper body crop, no face, no head, clean cel shaded anime illustration, soft rim light, blush on skin",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, curly hair, wavy hair, photorealistic, 3d, blurry, smear, noise, second girl, extra face, duplicate",
+  "steps": 28,
+  "guidance": 7.0,
+  "width": 704,
+  "height": 960,
+  "init": "public/art/canon/final_b.webp",
+  "mask_box": "0.31,0.17,0.71,0.55",
+  "strength": 0.9,
+  "base_seed": 20001,
+  "frames": [
+    {
+      "file": "frame_00_seed20001.png",
+      "seed": 20001,
+      "seconds": 86.7
+    }
+  ]
+}
