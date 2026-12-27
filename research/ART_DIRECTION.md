@@ -58,3 +58,9 @@ bottom-left corner angled slightly, a black mouse lies to its right at the botto
 cropped by the frame and softly out of focus; the webcam is fixed on top of the monitor, no monitor
 in frame, wide framing showing her whole body and the base of the chair"
 Camera distance must not creep closer - full body + chair base stay visible.
+
+## What dj actually rewards (from selections)
+- APPROVED: s01,s02,s03,s04,h02,h03,h06,h07,h08, **s10 (legs stretched to the lens)**.
+- REJECTED: s11 (kneeling, hoodie loose), s12 (a near-copy of s07).
+- Reading: he picks **leg-toward-camera geometry and new silhouettes**, and rejects pose repeats.
+  Every next beat must change the geometry, not the mood.

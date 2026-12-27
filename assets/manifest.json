@@ -3,7 +3,7 @@
     1920,
     1080
   ],
-  "count": 15,
+  "count": 16,
   "items": [
     {
       "id": "s01",
@@ -76,6 +76,25 @@
       ],
       "is_16_9": true,
       "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "s10",
+      "source": "research/bases/s10_BEAT5_LEGS_TO_CAMERA.png",
+      "frame": "assets/frames/s10.png",
+      "source_size": [
+        1344,
+        768
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": true,
       "beat": null,
       "shot": "",
       "line": "",

@@ -32,7 +32,18 @@
       "shot": "hoodie slid off both shoulders, one knee up, bare thigh",
       "chat": "ааа, плечи полетели",
       "state": "разогрев"
+    },
+    {
+      "n": 5,
+      "frame": "research/bases/s10_BEAT5_LEGS_TO_CAMERA.png",
+      "shot": "legs stretched along the seat toward the webcam, hoodie as a dress, bare feet to the lens",
+      "chat": "ножки, я так и знал",
+      "state": "градус растёт"
     }
   ],
-  "prop_lock": "keyboard bottom-left, mouse bottom-center, webcam fixed above monitor, wide framing"
+  "prop_lock": "keyboard bottom-left, mouse bottom-center, webcam fixed above monitor, wide framing",
+  "rejected": [
+    "s11 (na коленях, не выбран)",
+    "s12 (повтор s07, слабый эскалейшн)"
+  ]
 }
