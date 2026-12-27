@@ -3,7 +3,7 @@
     "name": "Nyxie",
     "real": "Yumi Kalen",
     "age": 21,
-    "role": "first-year student in Minsk, own room in a dorm, novice streamer",
+    "role": "ordinary first-year student in Minsk, own room in a dorm, beginner streamer",
     "note": "fictional adult (21), consensual, runs every scene"
   },
   "generated": "2026-12-27",
@@ -218,19 +218,19 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "master": "public/art/canon/plate_d.webp",
-    "candidates": [
-      "public/art/canon/plate_c.webp",
-      "public/art/canon/plate_e.webp"
+    "master": "public/art/canon/plate_i.webp",
+    "cozy": "public/art/canon/plate_j.webp",
+    "rejected": [
+      "plate_c",
+      "plate_d",
+      "plate_e"
     ],
-    "earlier": [
-      "public/art/canon/pov_stream_01.webp",
-      "public/art/canon/pov_stream_02.webp",
-      "public/art/canon/pov_stream_03.webp",
-      "public/art/canon/plate_a.webp",
-      "public/art/canon/plate_b.webp"
+    "rules": [
+      "anime cel-shaded rendering, not photographic",
+      "webcam POV from above the monitor — the monitor itself is never in frame, only the desk edge at the bottom",
+      "one fixed room, only the pose changes",
+      "ordinary student wardrobe: oversized sweater/cardigan, plain tee, leggings, socks — no gaming chair, no RGB, no cat-ear headset, no branded streamer kit"
     ],
-    "rules": "camera sits above the monitor — the monitor is never in frame; only the desk edge and keyboard at the bottom. One fixed room. Rendering is semi-realistic, not doll-like anime.",
-    "usage": "pass --init public/art/canon/plate_d.webp --mask-box 0.18,0.14,0.90,0.95 so the room stays pixel-identical and only the pose changes"
+    "inpaint": "--init public/art/canon/plate_i.webp --mask-box 0.26,0.05,0.74,0.86"
   }
 }
