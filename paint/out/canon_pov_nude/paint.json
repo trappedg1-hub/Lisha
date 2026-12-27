@@ -1,0 +1,20 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": null,
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, long silver hair, violet eyes, cat ear headphones, nude, topless, medium breasts, nipples, sitting back in a gaming chair, legs crossed over the armrest, laughing, blush, neon pink bedroom, cyan rim light, detailed skin",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views",
+  "steps": 26,
+  "guidance": 6.5,
+  "width": 640,
+  "height": 896,
+  "init": "public/art/canon/nyxie_canon_pov.webp",
+  "strength": 0.6,
+  "base_seed": 4101,
+  "frames": [
+    {
+      "file": "frame_00_seed4101.png",
+      "seed": 4101,
+      "seconds": 649.2
+    }
+  ]
+}
