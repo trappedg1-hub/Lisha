@@ -4,9 +4,16 @@
 `CHARACTER` + `ANATOMY` + `[STATE]` + `[POSE]` + `[NO TEXT]` — блоки вставляются **дословно**,
 меняются только последние два. Любая правка блоков = новая версия канона, старые кадры устаревают.
 
-## STYLE (дословно)
-Ultra-detailed anime CG illustration, crisp black lineart, sharp focus, high contrast, clean cel
-shading with glossy highlights, subtle rim light.
+## STYLE (дословно) — баланс, утверждён после ревью
+Stylized anime CG illustration, polished anime game key visual look. Graceful stylized anatomy, long
+elegant legs, crisp black lineart, soft cel shading with gentle gradients, glossy highlights, tasteful
+blush. Not photorealistic, no pores, no photographic texture. 4k, full HD.
+Лицо — аниме: крупные глаза с чистым бликом, нос одной линией. Тело — мягкая стилизация, не фото.
+
+## FEET (дословно) — важный акцент
+Одна стопа подана в кадр: высокий подъём, тонкая лодыжка, аккуратные пальцы с мягким розовым
+ногтем, тёплый свет по подошве и пятке, чистый силуэт. Без искажений, без лишних пальцев.
+Пишем буквально: «high arch, slim ankle, five neat toes, no distortion, no extra toes».
 
 ## CAMERA (дословно)
 CAMERA locked: viewer POV through her webcam, low near desk level, slightly left of centre, she is
@@ -38,6 +45,10 @@ No text, no lettering, no logos. 3:4 portrait
 ## Continuity ledger (что снято — то снято)
 Снятая вещь не возвращается и лежит на виду: на столе, на подлокотнике кресла, на полу.
 Каждый следующий кадр объявляет состояние в блоке `STATE`.
+
+**Железное правило предметов:** вещь либо в руках, либо лежит — не одновременно.
+Если она держит носки, носков на столе нет. Если носки на столе — руки пусты.
+В каждом промпте это прописывается буквально: «...in her hand, NOT on the desk».
 
 День 1 (10 сабов, стесняется):
 1. всё надето — кардиган, камисоль, легинсы, оба носка
