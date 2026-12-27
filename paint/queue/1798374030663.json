@@ -1,0 +1,14 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views",
+  "steps": "24",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "960",
+  "seed": "2005",
+  "count": "1",
+  "prompt": "masterpiece, best quality, absurdres, 1girl, solo, long silver hair, cat ear headphones, wet white shirt, see-through clothes, wet clothes, no bra, nipples visible, fabric clinging, blush, neon pink bedroom, detailed skin, anime CG",
+  "requested_at": "2026-12-27T12:20:30.663Z",
+  "out": "nyxie_sheer"
+}
