@@ -1,7 +1,9 @@
 # STATE — LIVE BLUSH
 
 - Current phase: P0 complete. P0.1 (Vercel deploy target) done. P1 NOT started (per owner instruction).
-- Branch: arena/ea080eec-lisha (branched from `main` @ d5425d1).
+- Branch: arena/ea080eec-lisha (branched from `main` @ d5425d1). PR #3 open: deploy hardening + first-paint polish, CI green.
+- Open PR #2 (branch arena/1d97b029-lisha) carries the P2 systems slice + a bare vercel.json — land order matters, see PR #3 body.
+- Deployment Protection: project `lisha` is on team SSO, so every `*.vercel.app` URL (preview AND production) returns the Vercel login wall to anonymous visitors. Public play requires dashboard → Settings → Deployment Protection → Vercel Authentication = Disabled, or a custom domain.
 - Hosting: Vercel project `lisha` → production https://lisha-topaz.vercel.app ; GitHub Pages workflow still wired as backup.
 - Deploy config: `vercel.json` (framework `vite`, `npm ci`, `npm run build`, output `dist`, noindex + cache headers). Branch pushes → preview deployments; production promotion is manual.
 - Build: `npm run check` (tsc + vitest + vite build) — must be green; CI runs it on PRs.
