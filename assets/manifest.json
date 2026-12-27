@@ -3,7 +3,7 @@
     1920,
     1080
   ],
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "id": "s01",
@@ -50,6 +50,25 @@
       "source_size": [
         1376,
         768
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "s07",
+      "source": "research/bases/s07_BEAT4_HOODIE_OFF_SHOULDER.png",
+      "frame": "assets/frames/s07.png",
+      "source_size": [
+        2752,
+        1536
       ],
       "frame_size": [
         1920,
