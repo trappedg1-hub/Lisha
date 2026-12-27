@@ -3,7 +3,7 @@ name: Paint
 # Trigger A — push a request file. Works on any branch, needs no registration on main.
 # Trigger B — workflow_dispatch, once this file lands on the default branch.
 concurrency:
-  group: paint-farm
+  group: paint-${{ github.run_id }}
   cancel-in-progress: false
 
 on:
