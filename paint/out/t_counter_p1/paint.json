@@ -1,0 +1,21 @@
+{
+  "model": "gsdf/Counterfeit-V2.5",
+  "lora": null,
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, clean flat colours, sharp lineart, 1girl, solo, 21 years old, long straight copper-red hair, emerald green eyes, freckles, topless, bare breasts, nipples, bare shoulders, black leggings, sitting in a black and red gaming chair, blush, cramped dorm room, night window",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, missing limbs, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, curly hair, wavy hair, photorealistic, 3d, blurry, noise, second girl, extra face",
+  "steps": 30,
+  "guidance": 7.0,
+  "width": 704,
+  "height": 960,
+  "init": "public/art/canon/final_b.webp",
+  "mask_box": null,
+  "strength": 0.4,
+  "base_seed": 21001,
+  "frames": [
+    {
+      "file": "frame_00_seed21001.png",
+      "seed": 21001,
+      "seconds": 425.1
+    }
+  ]
+}
