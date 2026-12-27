@@ -5,7 +5,9 @@
     "age": 21,
     "look": "long straight copper-red hair, emerald green eyes, freckles, pale skin, slim curvy figure, long legs",
     "role": "ordinary student, beginner streamer, own room in a dorm, CIS",
-    "note": "fictional adult (21), consensual, runs every scene"
+    "note": "fictional adult (21), consensual, runs every scene",
+    "setting": "cramped university dorm room, CIS / post-Soviet city (context only, never rendered as text)",
+    "seat": "CHEAP black-and-red faux-leather gaming chair, tall back, worn, no logos, no RGB"
   },
   "generated": "2026-12-27",
   "sets": {
@@ -219,22 +221,22 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "master": "public/art/canon/red_06.webp",
+    "master": "public/art/canon/final_c.webp",
     "alt": [
-      "public/art/canon/red_04.webp",
-      "public/art/canon/red_05.webp",
-      "public/art/canon/red_03.webp"
+      "public/art/canon/final_a.webp",
+      "public/art/canon/final_b.webp"
     ],
-    "camera": "webcam low and slightly left, desk height",
+    "camera": "webcam POV, low and slightly left, at desk height",
     "rules": [
+      "cheap black-and-red gaming chair, high back, worn, no logos — never swap for an armchair or office chair",
       "viewer POV through the stream; monitor never in frame",
       "one level desk edge: realistic mechanical keyboard left, realistic mouse right, both on the same plane",
-      "she is centred and fully visible; exactly two legs, correct anatomy",
+      "she is centred and fully visible; exactly two legs, two feet, two socks",
       "long straight copper-red hair (no curls), emerald green eyes, freckles, slim curvy figure, long legs",
-      "minimal room: plain wall, single bed, radiator, window, one lamp, rug — nothing else",
+      "dorm room, minimal: plain wall, narrow single bed, radiator under a night window, thin curtains, laminate floor, one lamp, rug",
       "no text or lettering anywhere",
-      "room never changes; only pose, clothes and position do"
+      "room and chair never change; only pose, clothes and position do"
     ],
-    "inpaint": "--init public/art/canon/red_06.webp --mask-box 0.26,0.02,0.74,0.85"
+    "inpaint": "--init public/art/canon/final_c.webp --mask-box 0.27,0.02,0.75,0.87"
   }
 }
