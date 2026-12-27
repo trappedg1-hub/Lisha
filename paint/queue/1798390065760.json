@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, missing limbs, fused legs, three legs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, logos, censored, mosaic censoring, bar censor, curly hair, wavy hair, photorealistic, 3d, blurry, smear, noise, sparkles",
+  "steps": "34",
+  "guidance": "6.5",
+  "width": "704",
+  "height": "960",
+  "seed": "18003",
+  "count": "1",
+  "init": "public/art/canon/final_b.webp",
+  "strength": "0.9",
+  "mask_box": "0.25,0.04,0.80,0.78",
+  "feather": "64",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, clean flat colours, sharp lineart, 1girl, solo, long straight copper-red hair, emerald green eyes, light freckles, pale skin, slim curvy figure, long legs, fully nude, topless, medium breasts, nipples, no bra, bare legs, exactly two legs crossed at the knee, both feet visible in white socks, sitting in a cheap black and red gaming chair, blush, detailed skin",
+  "requested_at": "2026-12-27T16:47:45.760Z",
+  "out": "q_nude_full"
+}
