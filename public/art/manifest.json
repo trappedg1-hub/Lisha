@@ -219,22 +219,22 @@
   "renderer": "tools/svg2png.mjs",
   "notes": "raster hot set is capped at ladder P4; literal nudity comes only from public/art/nude (vector). See docs/GEN_RESEARCH.md",
   "canon": {
-    "master": "public/art/canon/red_01.webp",
+    "master": "public/art/canon/red_06.webp",
     "alt": [
-      "public/art/canon/red_02.webp",
+      "public/art/canon/red_04.webp",
+      "public/art/canon/red_05.webp",
       "public/art/canon/red_03.webp"
     ],
-    "camera": "webcam low, slightly left, near desk level",
+    "camera": "webcam low and slightly left, desk height",
     "rules": [
-      "viewer POV through the stream, monitor never in frame",
-      "one level desk; keyboard left, mouse right, same plane, clear of her",
-      "centred, head to feet, plain desk chair",
-      "long STRAIGHT copper-red hair, green eyes — no curls, no waves",
-      "anime cel-shaded rendering",
-      "ordinary student clothes, no gamer kit",
+      "viewer POV through the stream; monitor never in frame",
+      "one level desk edge: realistic mechanical keyboard left, realistic mouse right, both on the same plane",
+      "she is centred and fully visible; exactly two legs, correct anatomy",
+      "long straight copper-red hair (no curls), emerald green eyes, freckles, slim curvy figure, long legs",
+      "minimal room: plain wall, single bed, radiator, window, one lamp, rug — nothing else",
       "no text or lettering anywhere",
-      "one fixed room, only the pose changes"
+      "room never changes; only pose, clothes and position do"
     ],
-    "inpaint": "--init public/art/canon/red_01.webp --mask-box 0.18,0.02,0.84,0.85"
+    "inpaint": "--init public/art/canon/red_06.webp --mask-box 0.26,0.02,0.74,0.85"
   }
 }
