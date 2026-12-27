@@ -1,0 +1,16 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views, chromatic aberration",
+  "steps": "26",
+  "guidance": "6.5",
+  "width": "640",
+  "height": "896",
+  "seed": "5101",
+  "count": "1",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, long silver hair, violet eyes, cat ear headphones, nude, topless, medium breasts, nipples, sitting in a gaming chair with legs crossed, dorm room, neon pink light, cyan rim, detailed skin",
+  "init": "public/art/canon/pov_stream_01.webp",
+  "strength": "0.62",
+  "requested_at": "2026-12-27T12:57:53.000Z",
+  "out": "canon01_nude"
+}
