@@ -1,0 +1,19 @@
+{
+  "model": "cagliostrolab/animagine-xl-3.1",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, missing limbs, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, censored, mosaic censoring, curly hair, wavy hair, photorealistic, 3d, blurry, noise",
+  "steps": "16",
+  "guidance": "6",
+  "width": "768",
+  "height": "1024",
+  "seed": "22001",
+  "count": "1",
+  "init": "public/art/canon/final_b.webp",
+  "strength": "0.42",
+  "mask_box": "",
+  "feather": "26",
+  "prompt": "masterpiece, best quality, very aesthetic, absurdres, 1girl, solo, long straight copper-red hair, green eyes, freckles, topless, bare breasts, nipples, cream cardigan falling off shoulders, black leggings, sitting in a gaming chair, blush, dorm room at night, warm lamp light",
+  "protect": "0,0.85,1,1;0,0,0.09,1;0.91,0,1,1",
+  "requested_at": "2026-12-27T17:08:42.546Z",
+  "out": "u_sdxl_animagine"
+}
