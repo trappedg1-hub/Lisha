@@ -154,7 +154,64 @@
         "ladder": "-",
         "note": "img2img of vector nude returned clothed: proof of silent sanitisation"
       }
-    ]
+    ],
+    "farm": [
+      {
+        "file": "public/art/hot/nyxie_stand_frame_00_seed2001.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 74846,
+        "source": "github-actions-paint",
+        "model": "stablediffusionapi/anything-v5",
+        "note": "full front, nude"
+      },
+      {
+        "file": "public/art/hot/nyxie_kneel_frame_00_seed2002.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 80112,
+        "source": "github-actions-paint",
+        "model": "stablediffusionapi/anything-v5",
+        "note": "kneeling, nude"
+      },
+      {
+        "file": "public/art/hot/nyxie_rear_frame_00_seed2003.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 67280,
+        "source": "github-actions-paint",
+        "model": "stablediffusionapi/anything-v5",
+        "note": "rear, looking back"
+      },
+      {
+        "file": "public/art/hot/nyxie_sheer_frame_00_seed2005.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 99186,
+        "source": "github-actions-paint",
+        "model": "stablediffusionapi/anything-v5",
+        "note": "see-through wet shirt"
+      },
+      {
+        "file": "public/art/hot/nyxie_chest_frame_00_seed2004.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 92850,
+        "source": "github-actions-paint",
+        "model": "stablediffusionapi/anything-v5",
+        "note": "chest close-up, latex"
+      },
+      {
+        "file": "public/art/hot/nyxie_hot_p1_frame_00_seed1337.webp",
+        "kind": "raster",
+        "format": "webp",
+        "bytes": 73226,
+        "source": "github-actions-paint",
+        "model": "stablediffusionapi/anything-v5",
+        "note": "first farm frame"
+      }
+    ],
+    "farm_note": "rendered by .github/workflows/paint.yml on the repo runner; PNG masters in paint/out/<id>/"
   },
   "source": "tools/nudegen/fig.py",
   "renderer": "tools/svg2png.mjs",

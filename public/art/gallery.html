@@ -36,8 +36,8 @@
   <body>
     <header>
       <h1>NYXIE <span>::</span> ASSET SHELF</h1>
-      <p>18+. Fictional adult, 23. Three sets: painted pin-ups, the <b>HOT</b> ladder (image tool at its real
-      ceiling — gravity, straps, taut fabric), and the vector nude build (hand-authored, no filter).
+      <p>18+. Fictional adult, 23. Three sets: painted pin-ups, the <b>HOT</b> ladder from the image tool, the
+      <b>farm</b> renders from our own CI (explicit, no third-party filter),, and the vector nude build (hand-authored, no filter).
       SVG masters and PNG renders live in <code>public/art/nude/</code>, filter notes in <code>docs/GEN_RESEARCH.md</code>.</p>
     </header>
     <nav>
@@ -64,6 +64,14 @@
         ['hot_02_leaning.webp', 'P4 — Leaning In', 'weight on the desk, strap off the shoulder', 'ladder P4'],
         ['hot_01_cold.webp', 'P3 — Cold Room', 'no bra, ribbed cotton pulled taut', 'ladder P3'],
         ['ref_catsuit.webp', 'Ref — Catsuit', 'img2img sanitisation proof (vector nude came back dressed)', 'reference'],
+      ];
+      const FARM = [
+        ['nyxie_stand_frame_00_seed2001.webp', 'Farm — Full Front', 'nude, full body, arm up, neon corridor', 'render 01'],
+        ['nyxie_kneel_frame_00_seed2002.webp', 'Farm — Kneeling', 'nude on the bed, hands on thighs', 'render 02'],
+        ['nyxie_rear_frame_00_seed2003.webp', 'Farm — Rear', 'from behind, looking back, arch', 'render 03'],
+        ['nyxie_sheer_frame_00_seed2005.webp', 'Farm — See-Through', 'wet shirt, sheer cotton, no bra', 'render 04'],
+        ['nyxie_chest_frame_00_seed2004.webp', 'Farm — Chest', 'latex, sweat, arms up, close', 'render 05'],
+        ['nyxie_hot_p1_frame_00_seed1337.webp', 'Farm — Bed Head', 'first successful farm frame', 'render 06'],
       ];
       const NUDES = [
         ['1_standing.svg', 'Standing', 'full front, weight on the back leg', 'nude 01'],
@@ -94,6 +102,7 @@
       }
       PINS.forEach((p) => add(p[0], p[1], p[2], p[3], 'pinup'));
       HOTS.forEach((p) => add(p[0], p[1], p[2], p[3], 'hot'));
+      FARM.forEach((p) => add(p[0], p[1], p[2], p[3], 'hot'));
       NUDES.forEach((p) => add(p[0], p[1], p[2], p[3], 'nude'));
       lb.addEventListener('click', () => lb.classList.remove('on'));
       document.querySelectorAll('nav button').forEach((b) => {
