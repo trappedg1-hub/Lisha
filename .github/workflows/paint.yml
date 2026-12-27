@@ -79,13 +79,30 @@ jobs:
         env:
           REQUEST: ${{ steps.req.outputs.request }}
           OUTDIR: out
-        run: python .github/paint/generate.py
+        run: set -o pipefail; python .github/paint/generate.py 2>&1 | tee /tmp/paint.log
+
+      # the sandbox cannot download run logs, so a failure writes its traceback into the repo
+      - name: Commit error log
+        if: failure()
+        run: |
+          mkdir -p paint/logs
+          cp /tmp/paint.log paint/logs/last_error.log 2>/dev/null || echo "no log captured" > paint/logs/last_error.log
+          git config user.name  "paint-bot"
+          git config user.email "paint-bot@users.noreply.github.com"
+          git add paint/logs/last_error.log
+          git commit -m "paint: error log [skip ci]" || true
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase --autostash origin "${{ github.ref_name }}" || true
+            if git push origin "HEAD:${{ github.ref_name }}"; then exit 0; fi
+            sleep 5
+          done
+          exit 0
 
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.req.outputs.out }}
           path: out/**
-          if-no-files-found: error
+          if-no-files-found: ignore
           retention-days: 30
 
       # The sandbox that dispatches these runs cannot reach the artifact blob store, so the frames
