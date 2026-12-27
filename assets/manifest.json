@@ -3,8 +3,46 @@
     1920,
     1080
   ],
-  "count": 8,
+  "count": 10,
   "items": [
+    {
+      "id": "h06",
+      "source": "research/bases/h06_BEAT_KNEES_UP.png",
+      "frame": "assets/frames/h06.png",
+      "source_size": [
+        2048,
+        1152
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": "beat_01",
+      "shot": "reclined, knees up on the seat",
+      "line": "Опять ты последний. Я уже думала, ты не придёшь.",
+      "style_ref": false
+    },
+    {
+      "id": "h07",
+      "source": "research/bases/h07_BEAT_CHIN_ON_HAND.png",
+      "frame": "assets/frames/h07.png",
+      "source_size": [
+        1376,
+        768
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": "beat_02",
+      "shot": "leaning, chin on hand",
+      "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания.",
+      "style_ref": false
+    },
     {
       "id": "h02",
       "source": "research/bases/h02_ROOM_ANCHOR.png",
@@ -19,9 +57,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_01",
-      "shot": "wide, knees up on the seat",
-      "line": "Опять ты последний. Я уже думала, ты не придёшь.",
+      "beat": "beat_03",
+      "shot": "anchor wide, same room",
+      "line": "Вот так и сиди. Мне так удобно, тебе - полезно.",
       "style_ref": false
     },
     {
@@ -38,9 +76,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_02",
-      "shot": "leaning, chin on hand",
-      "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания.",
+      "beat": null,
+      "shot": "",
+      "line": "",
       "style_ref": false
     },
     {
@@ -57,9 +95,9 @@
       ],
       "is_16_9": true,
       "padded": false,
-      "beat": "beat_03",
-      "shot": "reclined, legs over the armrest",
-      "line": "Вот так и сиди. Мне так удобно, тебе - полезно.",
+      "beat": null,
+      "shot": "",
+      "line": "",
       "style_ref": false
     },
     {

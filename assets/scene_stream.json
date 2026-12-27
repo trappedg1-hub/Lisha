@@ -3,12 +3,39 @@
   "character": "valeria",
   "canon_ref": "research/bases/f01_CANON_CHARACTER.png",
   "room_ref": "research/bases/h02_ROOM_ANCHOR.png",
-  "camera": "POV from behind the desk, monitor back lower-left, mic boom upper-left, full body in the swivel chair",
+  "camera": "webcam above the monitor: no monitor in frame, desk edge + keyboard/mouse at the bottom edge",
   "beats": [
-    { "id": "beat_01", "frame": "research/bases/h02_ROOM_ANCHOR.png", "shot": "wide, knees up on the seat", "line": "Опять ты последний. Я уже думала, ты не придёшь." },
-    { "id": "beat_02", "frame": "research/bases/h03_ROOM_POSE_B.png", "shot": "leaning, chin on hand", "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания." },
-    { "id": "beat_03", "frame": "research/bases/g01_ROOM_WIDE.png", "shot": "reclined, legs over the armrest", "line": "Вот так и сиди. Мне так удобно, тебе - полезно." }
+    {
+      "id": "beat_01",
+      "frame": "research/bases/h06_BEAT_KNEES_UP.png",
+      "shot": "reclined, knees up on the seat",
+      "line": "Опять ты последний. Я уже думала, ты не придёшь."
+    },
+    {
+      "id": "beat_02",
+      "frame": "research/bases/h07_BEAT_CHIN_ON_HAND.png",
+      "shot": "leaning, chin on hand",
+      "line": "Не перебивай. У меня эфир, а у тебя - тридцать секунд внимания."
+    },
+    {
+      "id": "beat_03",
+      "frame": "research/bases/h02_ROOM_ANCHOR.png",
+      "shot": "anchor wide, same room",
+      "line": "Вот так и сиди. Мне так удобно, тебе - полезно."
+    }
   ],
-  "retired_outdoor_frames": ["b02", "b04", "b08", "c03", "c04", "d01", "d02", "e05", "z43", "z44", "z62"],
+  "retired_outdoor_frames": [
+    "b02",
+    "b04",
+    "b08",
+    "c03",
+    "c04",
+    "d01",
+    "d02",
+    "e05",
+    "z43",
+    "z44",
+    "z62"
+  ],
   "retire_reason": "skyline / wrong room - off-brief after ROOM LOCK"
 }
