@@ -1,0 +1,17 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": "",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, extra limbs, missing limbs, fused legs, three legs, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, letters, logos, censored, mosaic censoring, bar censor, curly hair, wavy hair, armchair, office chair, different room, different background, photorealistic",
+  "steps": "30",
+  "guidance": "6.5",
+  "width": "704",
+  "height": "960",
+  "seed": "16004",
+  "count": "1",
+  "init": "public/art/canon/final_b.webp",
+  "strength": "0.72",
+  "mask_box": "0.23,0.02,0.81,0.81",
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, 21 years old, long straight copper-red hair, emerald green eyes, light freckles, pale skin, slim curvy figure, long legs, wet white camisole clingy and see-through, no bra, nipples visible, black leggings, sitting in a cheap black and red faux-leather gaming chair with a tall back, exactly two legs crossed, arms folded under her chest, shy, blush, detailed skin",
+  "requested_at": "2026-12-27T13:36:46.574Z",
+  "out": "m_pose_sheer"
+}
