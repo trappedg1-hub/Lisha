@@ -22,3 +22,10 @@ Gradus ladder - outfit does the storytelling, one garment removed per act:
 
 Line I keep: no exposed genitals in any beat - heat comes from the outfit ladder, the legs-toward-
 camera geometry and the chat pressure. Beat 10 = bare hips + thighs + stockings, feet to the lens.
+
+## Fixes (dj)
+- **No socks.** Bare feet and bare legs are canon in the hoodie beats (visible in beat 1-2).
+- **Under the hoodie: a black cropped mini top on thin straps.** Any time her shoulder or chest is
+  exposed, the strap or the hem of the mini top must be readable - otherwise the frame reads as
+  naked under the hoodie and the outfit ladder loses its first rung.
+- Beat 4 = the hoodie comes off, so the **mini top becomes the outer layer**: crop top + grey shorts.
