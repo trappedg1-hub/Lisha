@@ -3,8 +3,65 @@
     1920,
     1080
   ],
-  "count": 11,
+  "count": 14,
   "items": [
+    {
+      "id": "s01",
+      "source": "research/bases/s01_BEAT1_SHY_HOODIE.png",
+      "frame": "assets/frames/s01.png",
+      "source_size": [
+        2048,
+        1152
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "s02",
+      "source": "research/bases/s02_BEAT2_HUG_KNEES.png",
+      "frame": "assets/frames/s02.png",
+      "source_size": [
+        2048,
+        2048
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": true,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "s03",
+      "source": "research/bases/s03_BEAT3_HEM_DOWN.png",
+      "frame": "assets/frames/s03.png",
+      "source_size": [
+        1376,
+        768
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
     {
       "id": "h08",
       "source": "research/bases/h08_BEAT_LEG_OVER_ARM.png",

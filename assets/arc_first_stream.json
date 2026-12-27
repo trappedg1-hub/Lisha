@@ -1,0 +1,30 @@
+{
+  "arc": "first_stream",
+  "character": "valeria",
+  "room_ref": "research/bases/h02_ROOM_ANCHOR.png",
+  "canon_ref": "research/bases/f01_CANON_CHARACTER.png",
+  "camera": "webcam above the monitor; keyboard+mouse at the bottom edge; full body in the chair",
+  "beats": [
+    {
+      "n": 1,
+      "frame": "research/bases/s01_BEAT1_SHY_HOODIE.png",
+      "shot": "knees together, sleeve over her mouth",
+      "chat": "го она вообще нас видит?",
+      "state": "стеснение"
+    },
+    {
+      "n": 2,
+      "frame": "research/bases/s02_BEAT2_HUG_KNEES.png",
+      "shot": "curled, hugging her knees",
+      "chat": "ну чё, стесняшка?",
+      "state": "привыкает"
+    },
+    {
+      "n": 3,
+      "frame": "research/bases/s03_BEAT3_HEM_DOWN.png",
+      "shot": "hoodie off one shoulder, pulling the hem down",
+      "chat": "плечи уже открыла, дальше то",
+      "state": "тепло"
+    }
+  ]
+}
