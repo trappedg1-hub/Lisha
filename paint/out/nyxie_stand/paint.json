@@ -1,0 +1,18 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": null,
+  "prompt": "masterpiece, best quality, absurdres, 1girl, solo, long silver hair, violet eyes, cat ear headphones, full body, standing, nude, medium breasts, nipples, hands behind head, blush, neon pink bedroom, cyan rim light, detailed skin, anime CG",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views",
+  "steps": 24,
+  "guidance": 6.5,
+  "width": 640,
+  "height": 960,
+  "base_seed": 2001,
+  "frames": [
+    {
+      "file": "frame_00_seed2001.png",
+      "seed": 2001,
+      "seconds": 1346.9
+    }
+  ]
+}
