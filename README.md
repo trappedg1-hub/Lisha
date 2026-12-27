@@ -25,7 +25,20 @@ node tools/screenshots.mjs   # docs/screenshots/ 390x844 + 1280x720
 ```
 
 ## Deploy
-GitHub Pages via `.github/workflows/deploy.yml` on push to `main`.
+Live: **https://lisha-topaz.vercel.app** (Vercel project `lisha`, production branch `main`).
+
+Two targets, same build:
+- **Vercel** — `vercel.json` sets framework `vite`, `npm ci`, `npm run build`, output `dist`, plus hard noindex and immutable asset caching. Every branch push builds a preview deployment; `main` promotes to production. No build env vars needed (static site, no backend).
+- **GitHub Pages** — `.github/workflows/deploy.yml` on push to `main`.
+
+### Vercel from the CLI
+```bash
+npx vercel link --yes --project lisha
+npx vercel deploy          # preview
+npx vercel deploy --prod   # production
+```
+Checks still gate merges: `npm run check` runs in PR CI.
+
 Feature branches + PRs per phase (see brief §12–13).
 
 ## Status

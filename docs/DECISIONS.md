@@ -27,3 +27,11 @@
 - No Chromium/Firefox/Playwright in the sandbox; only github.com / npm / pypi reachable (apt + browser CDNs blocked).
 - Solution: `puppeteer-core` + `@sparticuz/chromium` from npm (installed `--no-save`), shared libs from the package's `al2023.tar.br` via `LD_LIBRARY_PATH=/tmp/al2023/lib`.
 - Tool: `tools/screenshots.mjs` (mobile 390x844 + desktop 1280x720 of the preview build).
+
+## 2026-12-27 — Vercel is the primary host, Pages stays as backup
+- Project `lisha` (`prj_sxsgLOdlzV46Nd0SVxeeX4F2ibJJ`, team `team_cZY1Fk7Y66kaVzXepbiQyaOn`), framework preset `vite`, Node 26.x build image.
+- Why: instant per-branch preview URLs give reviewable builds without merging, which is what the P1A→STOP→P1B→STOP→P1C gates need. Pages only builds `main`, so it can't show a candidate sheet before approval.
+- Config lives in `vercel.json`, not in dashboard settings — one source of truth, reviewable in PRs.
+- `base: './'` in `vite.config.ts` kept: relative asset paths work identically on Pages, Vercel and `file://` previews, so no host-specific base path.
+- Content guard stays server-side too: `X-Robots-Tag: noindex` header in addition to the `<meta name="robots">` tag (crawlers that ignore meta still get the header).
+- Production promotion is manual per phase; branch pushes only ever create previews.
