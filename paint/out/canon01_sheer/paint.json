@@ -1,0 +1,20 @@
+{
+  "model": "stablediffusionapi/anything-v5",
+  "lora": null,
+  "prompt": "masterpiece, best quality, anime CG illustration, cel shaded, 1girl, solo, long silver hair, cat ear headphones, see-through clothes, wet white shirt, no bra, nipples visible, sitting in a gaming chair, dorm room, neon pink light, detailed skin",
+  "negative": "lowres, bad anatomy, bad hands, extra digits, deformed, worst quality, low quality, jpeg artifacts, watermark, signature, text, censored, mosaic censoring, bar censor, multiple views, chromatic aberration",
+  "steps": 26,
+  "guidance": 6.5,
+  "width": 640,
+  "height": 896,
+  "init": "public/art/canon/pov_stream_01.webp",
+  "strength": 0.5,
+  "base_seed": 5102,
+  "frames": [
+    {
+      "file": "frame_00_seed5102.png",
+      "seed": 5102,
+      "seconds": 464.3
+    }
+  ]
+}
