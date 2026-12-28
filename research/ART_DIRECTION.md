@@ -69,3 +69,8 @@ Camera distance must not creep closer - full body + chair base stay visible.
 A frame counts only if dj picks it in a two-option battle. **Auto-saved single generations are not
 accepted** unless he says otherwise. offer_options stays on for every pose; the 3-battles-per-turn
 cap means day 1 is finished across several turns.
+
+## Filter behaviour on apex beats
+Long negation lists ("no shorts, no panty edge, nothing under it") get the whole battle blocked.
+Heat that passes: pose geometry (legs open toward lens, hem dragged up, head back, flush), stated
+positively. Costume fidelity comes from referencing the accepted hoodie frames, not from prohibitions.
