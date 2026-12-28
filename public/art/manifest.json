@@ -240,6 +240,12 @@
     "note": "the ONLY plate in canon — every other frame was the same image family and has been removed",
     "prompt_lock": "public/art/canon/PROMPT.md",
     "style": "ultra-detailed anime CG, crisp black lineart, sharp focus, high contrast, clean cel shading, glossy highlights, subtle rim light",
-    "drift_rule": "every frame is STYLE+CAMERA+ROOM+CHARACTER+ANATOMY verbatim from PROMPT.md; only STATE and POSE change"
+    "drift_rule": "every frame is STYLE+CAMERA+ROOM+CHARACTER+ANATOMY verbatim from PROMPT.md; only STATE and POSE change",
+    "approved": [
+      "public/art/day01/01_hello.webp",
+      "public/art/day01/04_one_sock.webp",
+      "public/art/day01/05_socks_in_hand.webp"
+    ],
+    "day01_room_plate": "public/art/day01/02_legs.webp — room, light and camera reference for every day-1 frame"
   }
 }
