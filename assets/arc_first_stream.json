@@ -60,6 +60,13 @@
       "shot": "lying back, legs raised and crossed at the ankles toward the webcam",
       "chat": "чат: ещё выше",
       "state": "день 1, градус"
+    },
+    {
+      "n": 9,
+      "frame": "research/bases/x02_BEAT9_LEG_UNROLLED.png",
+      "shot": "one bare leg unrolled straight into the lens, sole huge at the frame edge, hem dragged up to the belly, cuff in her teeth",
+      "chat": "а ну-ка... вот это по-нашему",
+      "state": "день 1, битва 9 утверждена dj"
     }
   ],
   "prop_lock": "keyboard bottom-left, mouse bottom-center, webcam fixed above monitor, wide framing",
@@ -80,5 +87,5 @@
     10
   ],
   "rule": "10 poses per costume; day 1 costume = the grey hoodie, beats 1-10",
-  "accepted_poses": 8
+  "accepted_poses": 9
 }

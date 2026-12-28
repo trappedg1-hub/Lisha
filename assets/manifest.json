@@ -3,7 +3,7 @@
     1920,
     1080
   ],
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "id": "s01",
@@ -144,6 +144,25 @@
       "frame": "assets/frames/u03.png",
       "source_size": [
         2752,
+        1536
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "x02",
+      "source": "research/bases/x02_BEAT9_LEG_UNROLLED.png",
+      "frame": "assets/frames/x02.png",
+      "source_size": [
+        2720,
         1536
       ],
       "frame_size": [
