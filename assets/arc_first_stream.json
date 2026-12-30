@@ -86,14 +86,19 @@
     "s14 (bent over the desk, hips back)",
     "s15 (kneeling, bare hip)"
   ],
-  "planned": [
-    6,
-    7,
-    8,
-    9,
-    10
-  ],
+  "planned": [],
   "rule": "10 poses per costume; day 1 costume = the grey hoodie, beats 1-10",
   "accepted_poses": 10,
-  "day1_complete": true
+  "day1_complete": true,
+  "next_arc": {
+    "costume": "black tulle",
+    "day": 2,
+    "target": 10,
+    "existing": [
+      "h02_ROOM_ANCHOR",
+      "h06_BEAT_KNEES_UP",
+      "h07_BEAT_CHIN_ON_HAND",
+      "h08_BEAT_LEG_OVER_ARM"
+    ]
+  }
 }

@@ -53,3 +53,21 @@ props. Heat comes from leg geometry and line, not from new clothes.
 **10 poses per day-arc, 10 poses per costume.** Day 1 = the grey hoodie: beats 1-10 all in that one
 garment, no costume change inside the day. The black tulle set (h02/h06/h07/h08) is a separate
 costume and gets its own 10 later.
+
+## DAY 1 COMPLETE — 10/10 in the grey hoodie (commit 2996657)
+| # | frame | leg geometry |
+|---|---|---|
+| 1 | s01 | knees together, sleeve at mouth |
+| 2 | s02 | hugged knees, chin on sleeves |
+| 3 | s03 | hem pulled, one shoulder out |
+| 4 | s07 | hood off both shoulders, knee on seat |
+| 5 | s10 | legs along the seat to camera |
+| 6 | u01 | both legs out, ankles crossed, hands in hair |
+| 7 | u02 | one leg unrolled straight at the lens |
+| 8 | u03 | reclined, legs raised and crossed in the air |
+| 9 | x02 | leg fully unrolled, sole huge at frame edge, hem dragged to the belly |
+| 10 | y03 | both legs draped over the armrest, soles to the viewer, hoodie under her ribs |
+
+Ladder logic: knees together -> knee on seat -> legs on seat -> one leg extended -> both legs up ->
+legs draped open. Heat is carried by leg geometry + hem slippage, costume never changes.
+Next: day 2 = the black tulle set (h02/h06/h07/h08) gets its own 10.
