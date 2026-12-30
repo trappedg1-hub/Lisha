@@ -67,6 +67,13 @@
       "shot": "one bare leg unrolled straight into the lens, sole huge at the frame edge, hem dragged up to the belly, cuff in her teeth",
       "chat": "а ну-ка... вот это по-нашему",
       "state": "день 1, битва 9 утверждена dj"
+    },
+    {
+      "n": 10,
+      "frame": "research/bases/y03_BEAT10_LEGS_OVER_ARM.png",
+      "shot": "both bare legs draped high over the far armrest, ankles crossed at the top of frame, soles to the lens, hoodie bunched under her ribs, arm over her brow",
+      "chat": "斯特римерша в отключке, чат стоит",
+      "state": "день 1, битва 10 утверждена dj"
     }
   ],
   "prop_lock": "keyboard bottom-left, mouse bottom-center, webcam fixed above monitor, wide framing",
@@ -87,5 +94,6 @@
     10
   ],
   "rule": "10 poses per costume; day 1 costume = the grey hoodie, beats 1-10",
-  "accepted_poses": 9
+  "accepted_poses": 10,
+  "day1_complete": true
 }

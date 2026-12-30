@@ -3,7 +3,7 @@
     1920,
     1080
   ],
-  "count": 20,
+  "count": 21,
   "items": [
     {
       "id": "s01",
@@ -164,6 +164,25 @@
       "source_size": [
         2720,
         1536
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "y03",
+      "source": "research/bases/y03_BEAT10_LEGS_OVER_ARM.png",
+      "frame": "assets/frames/y03.png",
+      "source_size": [
+        2816,
+        1584
       ],
       "frame_size": [
         1920,
