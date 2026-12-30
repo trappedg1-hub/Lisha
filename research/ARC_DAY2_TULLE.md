@@ -1,0 +1,19 @@
+# DAY 2 — «sheer tulle» arc, 10 poses (target)
+
+**Costume lock (from accepted h06/h08):** one sheer black tulle slip dress — thin shoulder straps,
+soft gathered bust, hem to mid-thigh, translucent enough that the lamp reads the body through it;
+bare legs, bare feet, no socks, no shoes. Nothing is added and nothing is taken off inside the day:
+heat comes from strap slippage and leg geometry, same rule as day 1.
+
+**Room/prop lock:** identical to day 1 (`h02_ROOM_ANCHOR`) — amber dome lamp, boom mic upper left,
+keyboard bottom-left, mouse bottom-center, webcam on top of the monitor so no screen in frame,
+wide shot, whole body and chair base visible. 16:9, blue hour.
+
+**Ladder (each beat changes the body, no repeats of day 1 geometry):**
+1 chin-up sit, one strap off the shoulder  2 perched on the desk edge, ankle over ankle
+3 standing between chair and desk, hands on the boom mic, legs apart  4 straddling the chair backwards
+5 bent over the backrest, looking back up  6 lying across the seat, legs dangling to the lens
+7 on the floor leaning on the chair, one leg hooked over the armrest  8 one leg up on the armrest, dress clinging
+9 knees wide on the seat, leaning forward, sleeves of tulle fallen  10 standing arch, dress glowing sheer, legs to camera
+
+**Status:** 4 existing tulle frames kept as style anchors: `h02_ROOM_ANCHOR, h06_BEAT_KNEES_UP, h07_BEAT_CHIN_ON_HAND, h08_BEAT_LEG_OVER_ARM`.
