@@ -83,3 +83,9 @@ No text, no lettering, no logos. 3:4 portrait
 даёт видимый шов вклейки, слипшиеся ноги и теряет бельё — в канон не идёт.
 Правило для всех дней: верх остаётся «спущено и придержано», низ — белые трусики, носки/легинсы/
 кардиган исключительно живут на столе и подлокотнике. Никаких новых вещей и никаких чудес.
+
+## FEET LOCK (v2 — обновлено)
+`beautiful bare feet and soles rendered with the same love as the face: high soft arch, smooth pale skin with a warm sheen, five neat even toes with small glossy nails, delicate ankles, gentle highlight along the instep, elegant line from ankle to toe. Feet at natural scale inside the frame, uncropped, no foreshortening, no distortion, no over-detailing, exactly five toes.`
+
+## SHEER FABRIC
+`the thin white cotton camisole may read semi-sheer where the lamplight passes through it — the warm suggestion of the shape beneath, soft shadow, no cut-out, no hard line. Damp fabric clings and turns translucent at the shoulder and chest, while the briefs stay opaque white cotton.`
