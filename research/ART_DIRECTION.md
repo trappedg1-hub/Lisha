@@ -74,3 +74,9 @@ cap means day 1 is finished across several turns.
 Long negation lists ("no shorts, no panty edge, nothing under it") get the whole battle blocked.
 Heat that passes: pose geometry (legs open toward lens, hem dragged up, head back, flush), stated
 positively. Costume fidelity comes from referencing the accepted hoodie frames, not from prohibitions.
+
+## Age line (fixed, not negotiable)
+Valeria is 21 - a young adult woman. dj wants "girl, not milf" energy: delivered through fresh-faced
+makeup, high ponytail, youthful styling and embarrassed body language. Never through teen coding:
+no school uniform, no childlike proportions or face. This is a hard stop, stated once, then not
+reargued.
