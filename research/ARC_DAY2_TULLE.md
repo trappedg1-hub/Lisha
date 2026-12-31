@@ -29,3 +29,8 @@ lace-trim hem; plus a sheer lace robe worn open. Chest always lined, hips always
 ## Anti-artifact clause (dj)
 Every prompt now states: two legs, two feet, five toes each, one microphone, no duplicated props,
 clean overlapping silhouette. Feet stay clear of the keyboard and mouse.
+
+## Day-2 costume v3 (dj): modern sexy, not vintage lingerie
+Rib-knit micro two-piece / bodycon mini with cutout + mesh insert / low-rise skirt + halter. Bare
+legs, bare feet, no socks. Frame must contain NO monitor and no screen: webcam on top of the monitor
+means the screen is off-frame, only desk edge, keyboard bottom-left, mouse bottom-center in blur.
