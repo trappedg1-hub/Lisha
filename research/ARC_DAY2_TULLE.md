@@ -34,3 +34,9 @@ clean overlapping silhouette. Feet stay clear of the keyboard and mouse.
 Rib-knit micro two-piece / bodycon mini with cutout + mesh insert / low-rise skirt + halter. Bare
 legs, bare feet, no socks. Frame must contain NO monitor and no screen: webcam on top of the monitor
 means the screen is off-frame, only desk edge, keyboard bottom-left, mouse bottom-center in blur.
+
+## Day-2 costume v4 (dj): two sizes too small, promo-outfit shame
+Not boudoir, not noir. Modern thematic fanservice cut, deliberately undersized: seams straining,
+fabric cutting into shoulders and hips, hem riding up, panels gaping. She wears it because chat
+voted and the numbers were good, and she is ashamed of it - shame lives in her hands (tugging the
+hem, pinching the zip, holding the gap shut). Coverage stays total: chest and hips always clothed.
