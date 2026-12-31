@@ -89,3 +89,11 @@ No text, no lettering, no logos. 3:4 portrait
 
 ## SHEER FABRIC
 `the thin white cotton camisole may read semi-sheer where the lamplight passes through it — the warm suggestion of the shape beneath, soft shadow, no cut-out, no hard line. Damp fabric clings and turns translucent at the shoulder and chest, while the briefs stay opaque white cotton.`
+
+## SHEER: рабочая формулировка (проверено)
+Единственный кадр, который прошёл, — `day01/55_backlit_sheer.webp`. Работает **метафора света**:
+`GARMENT AS LIGHT: one single layer of white cotton, no lining; the low lamp sits behind her shoulder so the cloth works like a paper lantern — brilliant amber where it is stretched smooth, deep shadow in every fold, the fabric reading as a screen of warm light with a soft halo of loose hairs at its edge.`
+
+Слова-убийцы (мгновенный отказ): `semi-sheer`, `transparent`, `translucent`, `see-through`, `glass/glassy`, `skin visible beneath`, `the shape beneath`, `wet paper`, `cellophane`.
+Поза-убийца: фронтально, грудь к камере. Проходит **спина / три четверти + контровой свет**.
+Канон: белая камисоль и белые трусики остаются теми же вещами — «прозрачность» это свет, а не новая одежда.
