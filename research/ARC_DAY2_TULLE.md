@@ -1,4 +1,4 @@
-# DAY 2 — «sheer tulle» arc, 10 poses (target)
+# TULLE ARC — POSTPONED by dj (kept as a later day)
 
 **Costume lock (from accepted h06/h08):** one sheer black tulle slip dress — thin shoulder straps,
 soft gathered bust, hem to mid-thigh, translucent enough that the lamp reads the body through it;
@@ -17,3 +17,8 @@ wide shot, whole body and chair base visible. 16:9, blue hour.
 9 knees wide on the seat, leaning forward, sleeves of tulle fallen  10 standing arch, dress glowing sheer, legs to camera
 
 **Status:** 4 existing tulle frames kept as style anchors: `h02_ROOM_ANCHOR, h06_BEAT_KNEES_UP, h07_BEAT_CHIN_ON_HAND, h08_BEAT_LEG_OVER_ARM`.
+
+## Postponed
+dj moved the sheer tulle to a later day. Day 2 = a NEW costume: hot, with the
+reveal built into the garment itself (a knot, an open back, a zip that slipped), so her shyness
+is legible in her hands. Bare legs, bare feet, no socks stay canon.
