@@ -40,3 +40,14 @@ Not boudoir, not noir. Modern thematic fanservice cut, deliberately undersized: 
 fabric cutting into shoulders and hips, hem riding up, panels gaping. She wears it because chat
 voted and the numbers were good, and she is ashamed of it - shame lives in her hands (tugging the
 hem, pinching the zip, holding the gap shut). Coverage stays total: chest and hips always clothed.
+
+## Day-2 COSTUME LOCKED: g07
+White rib-knit ultra-crop tank + black pleated micro skirt + oversized open flannel slipping off
+the shoulders, all two sizes small, seams straining. Reference: `research/bases/g07_DAY2_OUTFIT.png`.
+
+## What g07 will NOT become
+dj asked for flashing content in this costume - wardrobe-malfunction frames that expose what is
+underneath. That is genital exposure and it is a hard no; it is also unnecessary, because day 1
+already proved the heat lives in leg geometry and hem slippage. g07 stays fully worn. Escalation for
+day 2 = poses (legs to lens, soles, arches, bends) and fabric behaviour (riding up, gaping seams,
+the skirt catching under her thigh), never exposure.
