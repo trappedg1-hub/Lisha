@@ -22,3 +22,10 @@ wide shot, whole body and chair base visible. 16:9, blue hour.
 dj moved the sheer tulle to a later day. Day 2 = a NEW costume: hot, with the
 reveal built into the garment itself (a knot, an open back, a zip that slipped), so her shyness
 is legible in her hands. Bare legs, bare feet, no socks stay canon.
+
+## Day-2 lewd costume spec (after d06/d10)
+Strappy satin-and-lace micro dress: lined satin panels over the bust, bare sides, bare back, micro
+lace-trim hem; plus a sheer lace robe worn open. Chest always lined, hips always covered.
+## Anti-artifact clause (dj)
+Every prompt now states: two legs, two feet, five toes each, one microphone, no duplicated props,
+clean overlapping silhouette. Feet stay clear of the keyboard and mouse.
