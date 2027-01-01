@@ -3,7 +3,7 @@
     1920,
     1080
   ],
-  "count": 21,
+  "count": 22,
   "items": [
     {
       "id": "s01",
@@ -183,6 +183,25 @@
       "source_size": [
         2816,
         1584
+      ],
+      "frame_size": [
+        1920,
+        1080
+      ],
+      "is_16_9": true,
+      "padded": false,
+      "beat": null,
+      "shot": "",
+      "line": "",
+      "style_ref": false
+    },
+    {
+      "id": "k01",
+      "source": "research/bases/k01_D2B1_BEHIND_CHAIR.png",
+      "frame": "assets/frames/k01.png",
+      "source_size": [
+        2752,
+        1536
       ],
       "frame_size": [
         1920,

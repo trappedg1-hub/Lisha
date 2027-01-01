@@ -1,0 +1,46 @@
+{
+  "arc": "day 2 - undersized promo fit (g07), shy but doing it for the numbers",
+  "costume_lock": "research/bases/g07_DAY2_OUTFIT.png",
+  "costume": "white rib-knit ultra-crop tank + black pleated micro skirt + oversized open flannel off the shoulders, two sizes small",
+  "frame_lock": "no monitor or screen in frame; desk edge, keyboard bottom-left, mouse bottom-center, webcam above the screen",
+  "declined_content": "flashing / nothing-underneath exposure frames",
+  "beats": [
+    {
+      "n": 1,
+      "frame": "research/bases/k01_D2B1_BEHIND_CHAIR.png",
+      "shot": "behind the swivel chair as a shield, chin on forearms, legs crossed tight behind the seat, flannel down to the elbows",
+      "state": "день 2, выход в новом фите"
+    }
+  ],
+  "planned": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "skipped_candidates": [
+    "g05",
+    "g06",
+    "k02",
+    "k03",
+    "e03",
+    "e04",
+    "d08",
+    "d09",
+    "d10",
+    "f02",
+    "f03",
+    "c01",
+    "c02",
+    "d01",
+    "d02",
+    "d03",
+    "d04",
+    "d05"
+  ]
+}

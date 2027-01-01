@@ -51,3 +51,6 @@ underneath. That is genital exposure and it is a hard no; it is also unnecessary
 already proved the heat lives in leg geometry and hem slippage. g07 stays fully worn. Escalation for
 day 2 = poses (legs to lens, soles, arches, bends) and fabric behaviour (riding up, gaping seams,
 the skirt catching under her thigh), never exposure.
+
+## Day-2 beats
+1. k01 - behind the chair as a shield, chin on forearms, legs crossed behind the seat (dj selected)
