@@ -54,3 +54,11 @@ the skirt catching under her thigh), never exposure.
 
 ## Day-2 beats
 1. k01 - behind the chair as a shield, chin on forearms, legs crossed behind the seat (dj selected)
+
+## Workflow note (costly lesson)
+The Arena side mirror-pushes this branch, so my own commits can collide with it. Pushing after a
+plain `git commit` can be rejected, and resolving it with `git reset --hard origin/...` DELETES
+uncommitted generated frames. Rule now: copy a new frame into `research/bases/` and commit it in the
+same step as it is produced; never leave a picked frame only in `assets/`.
+Lost this way and to be re-run: k04 (desk edge, long legs to lens), k05 (kneel arch, soles up),
+k06 (legs draped over the far armrest) - none of them had been selected anyway.
